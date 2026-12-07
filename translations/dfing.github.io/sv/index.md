@@ -15,7 +15,7 @@ Steam-, itch.io- och klassiska versioner för både Windows och Linux stöds.
 Kortfattade instruktioner för hur du installerar översättningen:
 
 - Hämta installationsprogrammet, packa upp det och kör filen `dfint-installer`.
-- Välj spelets körbara fil (”Öppna”, `Dwarf Fortress.exe` eller `dwarfort`). Du kan också lägga filen `dfint-installer` i spelets katalog, då hittar den spelets körbara fil själv.
+- Välj spelets körbara fil (`Dwarf Fortress.exe` eller `dwarfort`) via ”Öppna”. Du kan också lägga filen `dfint-installer` i spelets katalog, så hittar installationsprogrammet spelets körbara fil automatiskt.
 - Välj översättningsspråk och tryck sedan på ”Uppdatera”.
 - Starta spelet.
 - Om du vill uppdatera översättningen eller konfigurationen för en nyare spelversion kör du installationsprogrammet igen, medan spelet är avstängt, och trycker sedan på ”Uppdatera”.
