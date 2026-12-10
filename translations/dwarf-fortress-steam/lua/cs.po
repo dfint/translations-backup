@@ -1,10 +1,10 @@
 # Translators:
-# Transifex Bot <>, 2025
 # Out man, 2026
+# Transifex Bot <>, 2026
 # 
 msgid ""
 msgstr ""
-"Last-Translator: Out man, 2026\n"
+"Last-Translator: Transifex Bot <>, 2026\n"
 "Language-Team: Czech (https://app.transifex.com/dwarf-fortress-translation/teams/22396/cs/)\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -28,12 +28,12 @@ msgstr ""
 #. local m_type=(i%2 == 1) and "metal" or "silk"
 #: data/init/generators.lua:319
 msgid "metal"
-msgstr "kov"
+msgstr ""
 
 #. local m_type=(i%2 == 1) and "metal" or "silk"
 #: data/init/generators.lua:319
 msgid "silk"
-msgstr "hedvábí"
+msgstr ""
 
 #. AGRICULTURE={"agricultural"}
 #: data/init/globals.lua:325
@@ -4120,7 +4120,7 @@ msgstr "oválný"
 #. }).." and "..pick_random({
 #. if options.and_add then desc=desc.." and " else desc=desc.." " end
 #. elseif sch == 1 then add_desc(" and ")
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1949
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1955
 #: data/vanilla/vanilla_procedural/scripts/generators/creatures/shared_info.lua:4146
 #: data/vanilla/vanilla_procedural/scripts/generators/creatures/shared_info.lua:6489
 msgid " and "
@@ -5419,9 +5419,9 @@ msgstr "děsivé rysy"
 #. local possessive=" of "..experiment_name
 #. return name.." of "..add_name..":"..names.." of "..add_name..":"..name_adj
 #: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:499
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1328
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1464
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:2067
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1334
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1470
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:2073
 msgid " of "
 msgstr " z"
 
@@ -5433,7 +5433,7 @@ msgstr "Nyní poznáš, proč se bojíš noci."
 #. sickness_name="night sickness"
 #. options.sickness_name="night sickness"
 #: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:524
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1284
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1290
 msgid "night sickness"
 msgstr "noční nemoc"
 
@@ -5874,8 +5874,8 @@ msgstr "makabrózní způsoby"
 #. name_string="humanoid"
 #: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:736
 #: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:938
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1534
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1574
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1540
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1580
 msgid "humanoid"
 msgstr "humanoid"
 
@@ -6066,393 +6066,393 @@ msgid " monster curse"
 msgstr " kletba nestvůry"
 
 #. return "it is crazed for blood and flesh"
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1238
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1244
 msgid "it is crazed for blood and flesh"
 msgstr "šílí po krvi a mase"
 
 #. local
 #. name_str="were"..rcp.name_string..":were"..rcp.name_string.."s:were"..rcp.name_string.."]"
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1242
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1248
 msgid "were"
 msgstr "vlkodlak"
 
 #. local
 #. name_str="were"..rcp.name_string..":were"..rcp.name_string.."s:were"..rcp.name_string.."]"
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1242
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1248
 msgid ":were"
 msgstr ":vlkodlak"
 
 #. local
 #. name_str="were"..rcp.name_string..":were"..rcp.name_string.."s:were"..rcp.name_string.."]"
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1242
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1248
 msgid "s:were"
 msgstr "s:vlkodlak"
 
 #. options.pref_str=options.pref_str or {"unsettling origin"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1285
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1291
 msgid "unsettling origin"
 msgstr "znepokojivý původ"
 
 #. add_desc(" This night creature was first created ")
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1314
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1320
 msgid " This night creature was first created "
 msgstr " Tato noční bytost byla poprvé stvořena"
 
 #. add_desc("accidentally ")
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1316
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1322
 msgid "accidentally "
 msgstr "náhodně"
 
 #. add_desc("by the ")
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1318
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1324
 msgid "by the "
 msgstr "od"
 
 #. add_desc(" through the fiend's terrifying power")
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1333
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1339
 msgid " through the fiend's terrifying power"
 msgstr " skrze strašlivou moc zlého ducha"
 
 #. add_desc(" through the fiend's twisted power")
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1335
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1341
 msgid " through the fiend's twisted power"
 msgstr " skrze pokřivenou moc zlého ducha"
 
 #. add_desc(" through the fiend's chaotic power")
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1337
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1343
 msgid " through the fiend's chaotic power"
 msgstr " skrze chaotickou moc zlého ducha"
 
 #. add_desc(" after horrible experiments")
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1339
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1345
 msgid " after horrible experiments"
 msgstr " po hrozných pokusech"
 
 #. add_desc(" gone wrong")
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1341
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1347
 msgid " gone wrong"
 msgstr " které se zvrtly"
 
 #. if deformity or chaos then add_desc(" unleashed upon ")
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1345
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1351
 msgid " unleashed upon "
 msgstr " vypuštěná na"
 
 #. else add_desc(" on ")
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1346
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1352
 msgid " on "
 msgstr " na"
 
 #. if options.amalgam_experiment then add_desc("multitudes")
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1348
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1354
 msgid "multitudes"
 msgstr "zástupy"
 
 #. add_desc("the ")
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1350
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1929
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1356
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1935
 msgid "the "
 msgstr "the"
 
 #. else add_desc("an unknown creature")
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1360
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1366
 msgid "an unknown creature"
 msgstr "neznámý tvor"
 
 #. add_desc(" in "..ropar.experimenter_create_st.name.translated)
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1367
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1373
 msgid " in "
 msgstr " v"
 
 #. add_desc(" in the year "..tostring(world.year)..".")
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1369
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1375
 msgid " in the year "
 msgstr " v roce"
 
 #. {"hand","hands"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1377
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1383
 msgctxt "humanoid"
 msgid "hand"
 msgstr "ruka"
 
 #. {"hand","hands"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1377
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1383
 msgctxt "humanoid"
 msgid "hands"
 msgstr "ruce"
 
 #. {"demon","demons"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1378
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1384
 msgctxt "humanoid"
 msgid "demon"
 msgstr "démon"
 
 #. {"demon","demons"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1378
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1384
 msgctxt "humanoid"
 msgid "demons"
 msgstr "démoni"
 
 #. {"warrior","warriors"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1379
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1385
 msgctxt "humanoid"
 msgid "warrior"
 msgstr "válečník"
 
 #. {"warrior","warriors"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1379
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1385
 msgctxt "humanoid"
 msgid "warriors"
 msgstr "válečníci"
 
 #. {"soldier","soldiers"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1380
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1386
 msgctxt "humanoid"
 msgid "soldier"
 msgstr "voják"
 
 #. {"soldier","soldiers"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1380
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1386
 msgctxt "humanoid"
 msgid "soldiers"
 msgstr "vojáci"
 
 #. {"fist","fists"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1381
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1387
 msgctxt "humanoid"
 msgid "fist"
 msgstr "pěst"
 
 #. {"fist","fists"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1381
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1387
 msgctxt "humanoid"
 msgid "fists"
 msgstr "pěsti"
 
 #. {"eye","eyes"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1382
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1388
 msgctxt "humanoid"
 msgid "eye"
 msgstr "oko"
 
 #. {"eye","eyes"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1382
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1388
 msgctxt "humanoid"
 msgid "eyes"
 msgstr "oči"
 
 #. {"giant","giants"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1385
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1391
 msgctxt "humanoid_giant"
 msgid "giant"
 msgstr "obr"
 
 #. {"giant","giants"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1385
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1391
 msgctxt "humanoid_giant"
 msgid "giants"
 msgstr "obři"
 
 #. {"hulk","hulks"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1386
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1392
 msgctxt "humanoid_giant"
 msgid "hulk"
 msgstr "obrovska masa"
 
 #. {"hulk","hulks"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1386
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1392
 msgctxt "humanoid_giant"
 msgid "hulks"
 msgstr "obrovské masy"
 
 #. {"tower","towers"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1387
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1393
 msgctxt "humanoid_giant"
 msgid "tower"
 msgstr "věž"
 
 #. {"tower","towers"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1387
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1393
 msgctxt "humanoid_giant"
 msgid "towers"
 msgstr "věže"
 
 #. {"mountain","mountains"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1388
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1394
 msgctxt "humanoid_giant"
 msgid "mountain"
 msgstr "hora"
 
 #. {"mountain","mountains"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1388
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1394
 msgctxt "humanoid_giant"
 msgid "mountains"
 msgstr "hory"
 
 #. {"dog","dogs"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1391
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1397
 msgctxt "beast_small"
 msgid "dog"
 msgstr "pes"
 
 #. {"dog","dogs"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1391
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1397
 msgctxt "beast_small"
 msgid "dogs"
 msgstr "psi"
 
 #. {"hound","hounds"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1392
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1398
 msgctxt "beast_small"
 msgid "hound"
 msgstr "lovecký pes"
 
 #. {"hound","hounds"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1392
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1398
 msgctxt "beast_small"
 msgid "hounds"
 msgstr "lovečtí psi"
 
 #. {"wolf","wolves"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1393
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1399
 msgctxt "beast_small"
 msgid "wolf"
 msgstr "vlk"
 
 #. {"wolf","wolves"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1393
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1399
 msgctxt "beast_small"
 msgid "wolves"
 msgstr "vlci"
 
 #. {"beast","beasts"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1396
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1402
 msgctxt "beast_large"
 msgid "beast"
 msgstr "bestie"
 
 #. {"beast","beasts"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1396
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1402
 msgctxt "beast_large"
 msgid "beasts"
 msgstr "bestie"
 
 #. {"monster","monsters"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1397
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1403
 msgctxt "beast_large"
 msgid "monster"
 msgstr "monstrum"
 
 #. {"monster","monsters"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1397
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1403
 msgctxt "beast_large"
 msgid "monsters"
 msgstr "monstra"
 
 #. {"creature","creatures"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1398
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1404
 msgctxt "beast_large"
 msgid "creature"
 msgstr "tvor"
 
 #. {"creature","creatures"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1398
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1404
 msgctxt "beast_large"
 msgid "creatures"
 msgstr "tvorové"
 
 #. {"mistake","mistakes"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1401
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1407
 msgctxt "failed_small"
 msgid "mistake"
 msgstr "chyba"
 
 #. {"mistake","mistakes"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1401
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1407
 msgctxt "failed_small"
 msgid "mistakes"
 msgstr "chyby"
 
 #. {"folly","follies"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1402
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1408
 msgctxt "failed_small"
 msgid "folly"
 msgstr "pošetilost"
 
 #. {"folly","follies"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1402
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1408
 msgctxt "failed_small"
 msgid "follies"
 msgstr "pošetilosti"
 
 #. {"experiment","experiments"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1403
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1409
 msgctxt "failed_small"
 msgid "experiment"
 msgstr "experiment"
 
 #. {"experiment","experiments"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1403
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1409
 msgctxt "failed_small"
 msgid "experiments"
 msgstr "experimenty"
 
 #. {"nightmare","nightmares"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1406
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1412
 msgctxt "failed_large"
 msgid "nightmare"
 msgstr "noční můra"
 
 #. {"nightmare","nightmares"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1406
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1412
 msgctxt "failed_large"
 msgid "nightmares"
 msgstr "noční můry"
 
 #. {"catastrophe","catastrophes"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1407
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1413
 msgctxt "failed_large"
 msgid "catastrophe"
 msgstr "katastrofa"
 
 #. {"catastrophe","catastrophes"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1407
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1413
 msgctxt "failed_large"
 msgid "catastrophes"
 msgstr "katastrofy"
 
 #. {"disaster","disasters"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1408
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1414
 msgctxt "failed_large"
 msgid "disaster"
 msgstr "neštěstí"
 
 #. {"disaster","disasters"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1408
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1414
 msgctxt "failed_large"
 msgid "disasters"
 msgstr "neštěstí"
 
 #. deformity_chaos={"horror"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1414
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1420
 msgctxt "experiment_random_names"
 msgid "horror"
 msgstr "hrůza"
 
 #. deformity={"misfortune"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1415
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1421
 msgctxt "experiment_random_names"
 msgid "misfortune"
 msgstr "smůla"
 
 #. chaos={"chaos"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1416
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1422
 msgctxt "experiment_random_names"
 msgid "chaos"
 msgstr "chaos"
 
 #. night={"night"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1417
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1423
 msgctxt "experiment_random_names"
 msgid "night"
 msgstr "noc"
@@ -6460,249 +6460,249 @@ msgstr "noc"
 #. local possessive=experiment_name.."'s "
 #. return add_name.."'s "..name..":"..add_name.."'s
 #. "..names..":"..add_name.."'s "..name_adj
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1461
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:2064
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1467
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:2070
 msgid "'s "
 msgstr " "
 
 #. name_string="quadruped"
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1591
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1597
 msgctxt "beast_experiment_rcps"
 msgid "quadruped"
 msgstr "čtyřnožec"
 
 #. name_string="hexapod"
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1597
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1603
 msgctxt "beast_experiment_rcps"
 msgid "hexapod"
 msgstr "šestinožec"
 
 #. name_string="spider"
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1602
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1608
 msgctxt "beast_experiment_rcps"
 msgid "spider"
 msgstr "pavouk"
 
 #. name_string="scorpion"
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1607
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1613
 msgctxt "beast_experiment_rcps"
 msgid "scorpion"
 msgstr "štír"
 
 #. name_string="decapod"
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1614
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1620
 msgctxt "beast_experiment_rcps"
 msgid "decapod"
 msgstr "desetinožec"
 
 #. name_string="octopod"
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1619
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1625
 msgctxt "beast_experiment_rcps"
 msgid "octopod"
 msgstr "osminožec"
 
 #. name_string="primate"
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1624
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1630
 msgctxt "beast_experiment_rcps"
 msgid "primate"
 msgstr "primát"
 
 #. name_string="blob"
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1699
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1705
 msgctxt "failed_experiment_rcps"
 msgid "blob"
 msgstr "slizová hrouda"
 
 #. name_string="maggot"
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1704
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1710
 msgctxt "failed_experiment_rcps"
 msgid "maggot"
 msgstr "larva"
 
 #. name_string="worm"
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1709
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1715
 msgctxt "failed_experiment_rcps"
 msgid "worm"
 msgstr "červ"
 
 #. name_string="wyrm"
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1714
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1720
 msgctxt "failed_experiment_rcps"
 msgid "wyrm"
 msgstr "wyrm"
 
 #. name_string="snake"
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1719
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1725
 msgctxt "failed_experiment_rcps"
 msgid "snake"
 msgstr "had"
 
 #. name_string="armless biped"
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1724
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1730
 msgctxt "failed_experiment_rcps"
 msgid "armless biped"
 msgstr "dvounožec bez rukou"
 
 #. AGRICULTURE={add="it looks constantly to the sky for rain"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1791
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1797
 msgctxt "sphere_flavor"
 msgid "it looks constantly to the sky for rain"
 msgstr "neustále vzhlíží k nebi kvůli dešti"
 
 #. ANIMALS={add="it growls, buzzes, clicks and generally makes a varied
 #. racket"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1792
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1798
 msgctxt "sphere_flavor"
 msgid "it growls, buzzes, clicks and generally makes a varied racket"
 msgstr "vrčí, bzučí, cvaká a celkově vydává různé kravály"
 
 #. ART={add="it is decorated with intricate patterns"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1793
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1799
 msgctxt "sphere_flavor"
 msgid "it is decorated with intricate patterns"
 msgstr "je ozdoben složitými vzory"
 
 #. BALANCE={add="it is perfectly symmetric"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1794
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1800
 msgctxt "sphere_flavor"
 msgid "it is perfectly symmetric"
 msgstr "je dokonale symetrický"
 
 #. BEAUTY={add="it is strikingly beautiful"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1795
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1801
 msgctxt "sphere_flavor"
 msgid "it is strikingly beautiful"
 msgstr "je nápadně krásný"
 
 #. BIRTH={add="it is covered with a filmy sac"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1796
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1802
 msgctxt "sphere_flavor"
 msgid "it is covered with a filmy sac"
 msgstr "je pokryt tenkou blánou"
 
 #. BLIGHT={add="nearby vegetation seem to shrink away from it"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1797
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1803
 msgctxt "sphere_flavor"
 msgid "nearby vegetation seem to shrink away from it"
 msgstr "okolní vegetace se před ním zdánlivě stahuje"
 
 #. BOUNDARIES={add="the pieces of its body are carefully separated by
 #. markings"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1798
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1804
 msgctxt "sphere_flavor"
 msgid "the pieces of its body are carefully separated by markings"
 msgstr "části jeho těla jsou pečlivě odděleny značkami"
 
 #. CAVERNS={add="its moans seem to echo no matter where it resides"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1799
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1805
 msgctxt "sphere_flavor"
 msgid "its moans seem to echo no matter where it resides"
 msgstr "jeho sténání se zdá znít ozvěnou všude, kde se nachází"
 
 #. CHAOS={add="it spins wildly, lurching and howling"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1800
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1806
 msgctxt "sphere_flavor"
 msgid "it spins wildly, lurching and howling"
 msgstr "divoce se otáčí, potácí a vyje"
 
 #. CHARITY={add="it seems very pleasant"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1801
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1807
 msgctxt "sphere_flavor"
 msgid "it seems very pleasant"
 msgstr "zdá se velmi příjemný"
 
 #. CHILDREN={add="it never misses an opportunity to jump in puddles"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1802
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1808
 msgctxt "sphere_flavor"
 msgid "it never misses an opportunity to jump in puddles"
 msgstr "nikdy nepropásne příležitost skočit do louže"
 
 #. COASTS={add="it appears to be covered with rocky crags"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1803
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1809
 msgctxt "sphere_flavor"
 msgid "it appears to be covered with rocky crags"
 msgstr "zdá se být pokryt skalními výčnělky"
 
 #. CONSOLATION={add="it radiates a sad kindness"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1804
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1810
 msgctxt "sphere_flavor"
 msgid "it radiates a sad kindness"
 msgstr "vyzařuje smutnou laskavost"
 
 #. COURAGE={add="it makes those around it feel brave"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1805
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1811
 msgctxt "sphere_flavor"
 msgid "it makes those around it feel brave"
 msgstr "dodává odvahu těm kolem něj"
 
 #. CRAFTS={add="it appears constructed"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1806
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1812
 msgctxt "sphere_flavor"
 msgid "it appears constructed"
 msgstr "působí uměle vytvořeně"
 
 #. CREATION={add="small objects seem to pop into existence around it"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1807
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1813
 msgctxt "sphere_flavor"
 msgid "small objects seem to pop into existence around it"
 msgstr "kolem něj se zdánlivě objevují malé předměty"
 
 #. DANCE={add="it whirls, skips and jumps whenever it moves"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1808
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1814
 msgctxt "sphere_flavor"
 msgid "it whirls, skips and jumps whenever it moves"
 msgstr "při pohybu se točí, poskakuje a skáče"
 
 #. DARKNESS={add="it is difficult to see clearly even in bright light"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1809
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1815
 msgctxt "sphere_flavor"
 msgid "it is difficult to see clearly even in bright light"
 msgstr "je těžké jej jasně vidět i na ostrém světle"
 
 #. DAWN={add="it always turns to welcome the rise of the sun"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1810
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1816
 msgctxt "sphere_flavor"
 msgid "it always turns to welcome the rise of the sun"
 msgstr "vždy se otočí, aby přivítal východ slunce"
 
 #. DAY={add="it hums pleasantly when the sun is high in the sky"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1811
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1817
 msgctxt "sphere_flavor"
 msgid "it hums pleasantly when the sun is high in the sky"
 msgstr "příjemně hučí, když je slunce vysoko na obloze"
 
 #. DEATH={add="it has a rattling exhale"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1812
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1818
 msgctxt "sphere_flavor"
 msgid "it has a rattling exhale"
 msgstr "má chraplavý výdech"
 
 #. DEFORMITY={add="its body is bent and misshapen"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1813
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1819
 msgctxt "sphere_flavor"
 msgid "its body is bent and misshapen"
 msgstr "jeho tělo je ohnuté a zdeformované"
 
 #. DEPRAVITY={add="it slavers uncontrollably"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1814
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1820
 msgctxt "sphere_flavor"
 msgid "it slavers uncontrollably"
 msgstr "nekontrolovaně slintá"
 
 #. DISCIPLINE={add="it moves with great focus"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1815
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1821
 msgctxt "sphere_flavor"
 msgid "it moves with great focus"
 msgstr "pohybuje se s velkým soustředěním"
 
 #. DISEASE={add="it bears malodorous pustules",odor="death"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1816
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1822
 msgctxt "sphere_flavor"
 msgid "it bears malodorous pustules"
 msgstr "má páchnoucí puchýře"
 
 #. DISEASE={add="it bears malodorous pustules",odor="death"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1816
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1822
 msgctxt "sphere_flavor"
 msgid "death"
 msgstr "smrt"
@@ -6710,7 +6710,7 @@ msgstr "smrt"
 #. DREAMS={add="the details of its form are easily forgotten without
 #. deliberate
 #. concentration"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1817
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1823
 msgctxt "sphere_flavor"
 msgid ""
 "the details of its form are easily forgotten without deliberate "
@@ -6719,313 +6719,313 @@ msgstr ""
 "bez vědomého soustředění se detaily její formy rychle vytrácejí z paměti"
 
 #. DUSK={add="it never looks toward the sun"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1818
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1824
 msgctxt "sphere_flavor"
 msgid "it never looks toward the sun"
 msgstr "nikdy se nedívá směrem ke slunci"
 
 #. DUTY={add="it is utterly still when not taking deliberate action"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1819
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1825
 msgctxt "sphere_flavor"
 msgid "it is utterly still when not taking deliberate action"
 msgstr "je naprosto nehybné, když úmyslně nejedná"
 
 #. EARTH={add="it looks very solid and stocky"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1820
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1826
 msgctxt "sphere_flavor"
 msgid "it looks very solid and stocky"
 msgstr "vypadá velmi pevně a zavalitě"
 
 #. FAMILY={add="it appears to be closely related to every other of its kind"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1821
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1827
 msgctxt "sphere_flavor"
 msgid "it appears to be closely related to every other of its kind"
 msgstr "zdá se být úzce příbuzné se všemi ostatními svého druhu"
 
 #. FAME={add="fanfare follows it wherever it goes"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1822
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1828
 msgctxt "sphere_flavor"
 msgid "fanfare follows it wherever it goes"
 msgstr "kdekoli jde, následuje jej fanfára"
 
 #. FATE={add="it never appears to be perturbed or surprised by any happening"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1823
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1829
 msgctxt "sphere_flavor"
 msgid "it never appears to be perturbed or surprised by any happening"
 msgstr "nikdy nevypadá rozrušeně nebo překvapeně"
 
 #. FERTILITY={add="it appears to be very healthy"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1824
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1830
 msgctxt "sphere_flavor"
 msgid "it appears to be very healthy"
 msgstr "zdá se být velmi zdravé"
 
 #. FESTIVALS={add="it skips and twirls as it moves"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1825
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1831
 msgctxt "sphere_flavor"
 msgid "it skips and twirls as it moves"
 msgstr "při pohybu poskakuje a točí se"
 
 #. FIRE={add="a sheen around it always seems to rise upward"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1826
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1832
 msgctxt "sphere_flavor"
 msgid "a sheen around it always seems to rise upward"
 msgstr "zdá se, že kolem ní se vždy zvedá lesk"
 
 #. FISH={add="it only looks comfortable when it is in the water"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1827
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1833
 msgctxt "sphere_flavor"
 msgid "it only looks comfortable when it is in the water"
 msgstr "vypadá pohodlně jen ve vodě"
 
 #. FISHING={add="it always moves carefully around water"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1828
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1834
 msgctxt "sphere_flavor"
 msgid "it always moves carefully around water"
 msgstr "vždy se pohybuje opatrně kolem vody"
 
 #. FOOD={add="it has the delicious smell of freshly-baked
 #. goods",odor="freshly-baked goods"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1829
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1835
 msgctxt "sphere_flavor"
 msgid "it has the delicious smell of freshly-baked goods"
 msgstr "voní jako čerstvě upečené pečivo"
 
 #. FOOD={add="it has the delicious smell of freshly-baked
 #. goods",odor="freshly-baked goods"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1829
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1835
 msgctxt "sphere_flavor"
 msgid "freshly-baked goods"
 msgstr "čerstvě upečené pečivo"
 
 #. FORGIVENESS={add="it is impossible to hold a grudge near it"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1830
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1836
 msgctxt "sphere_flavor"
 msgid "it is impossible to hold a grudge near it"
 msgstr "v jeho blízkosti nelze držet zášť"
 
 #. FORTRESSES={add="it is very sturdy-looking"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1831
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1837
 msgctxt "sphere_flavor"
 msgid "it is very sturdy-looking"
 msgstr "vypadá velmi robustně"
 
 #. FREEDOM={add="it eagerly moves from place to place"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1832
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1838
 msgctxt "sphere_flavor"
 msgid "it eagerly moves from place to place"
 msgstr "dychtivě se přesouvá z místa na místo"
 
 #. GAMBLING={add="it changes between two colors intermittently"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1833
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1839
 msgctxt "sphere_flavor"
 msgid "it changes between two colors intermittently"
 msgstr "střídavě mění mezi dvěma barvami"
 
 #. GAMES={add="it giggles at random"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1834
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1840
 msgctxt "sphere_flavor"
 msgid "it giggles at random"
 msgstr "náhodně se chichotá"
 
 #. GENEROSITY={add="it makes those around it want to give up their
 #. possessions"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1835
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1841
 msgctxt "sphere_flavor"
 msgid "it makes those around it want to give up their possessions"
 msgstr "vzbuzuje v ostatních touhu vzdát se svých věcí"
 
 #. HAPPINESS={add="it seems to smile constantly"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1836
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1842
 msgctxt "sphere_flavor"
 msgid "it seems to smile constantly"
 msgstr "zdá se, že se neustále usmívá"
 
 #. HEALING={add="it is surrounded by a gentle atmosphere"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1837
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1843
 msgctxt "sphere_flavor"
 msgid "it is surrounded by a gentle atmosphere"
 msgstr "je obklopeno jemnou atmosférou"
 
 #. HOSPITALITY={add="it radiates an aura of welcoming"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1838
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1844
 msgctxt "sphere_flavor"
 msgid "it radiates an aura of welcoming"
 msgstr "vyzařuje vítající auru"
 
 #. HUNTING={add="it inspects the ground intently as it moves"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1839
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1845
 msgctxt "sphere_flavor"
 msgid "it inspects the ground intently as it moves"
 msgstr "při pohybu pozorně zkoumá zem"
 
 #. INSPIRATION={add="flashes of energy pulse across its surface
 #. intermittently"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1840
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1846
 msgctxt "sphere_flavor"
 msgid "flashes of energy pulse across its surface intermittently"
 msgstr "záblesky energie pulzují po jeho povrchu"
 
 #. JEALOUSY={add="it appears to be a very bitter creature"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1841
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1847
 msgctxt "sphere_flavor"
 msgid "it appears to be a very bitter creature"
 msgstr "zdá se být velmi zatrpklé"
 
 #. JEWELS={add="its whole body appears to be faceted in a symmetric fashion"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1842
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1848
 msgctxt "sphere_flavor"
 msgid "its whole body appears to be faceted in a symmetric fashion"
 msgstr "celé jeho tělo vypadá symetricky facetované"
 
 #. JUSTICE={add="it seems eager to pronounce judgment on others"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1843
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1849
 msgctxt "sphere_flavor"
 msgid "it seems eager to pronounce judgment on others"
 msgstr "zdá se dychtivé vynášet soudy nad ostatními"
 
 #. LABOR={add="it appears very deliberate in its actions"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1844
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1850
 msgctxt "sphere_flavor"
 msgid "it appears very deliberate in its actions"
 msgstr "působí velmi záměrně ve svých činech"
 
 #. LAKES={add="it moves ponderously"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1845
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1851
 msgctxt "sphere_flavor"
 msgid "it moves ponderously"
 msgstr "pohybuje se těžkopádně"
 
 #. LAWS={add="it has a very stark look about it"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1846
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1852
 msgctxt "sphere_flavor"
 msgid "it has a very stark look about it"
 msgstr "má velmi strohý vzhled"
 
 #. LIES={add="it seems unerringly honest if one does not concentrate"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1847
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1853
 msgctxt "sphere_flavor"
 msgid "it seems unerringly honest if one does not concentrate"
 msgstr "zdá se neomylně upřímné, pokud se člověk nesoustředí"
 
 #. LIGHT={add="it returns surrounding light with a new vibrance and
 #. intensity"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1848
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1854
 msgctxt "sphere_flavor"
 msgid "it returns surrounding light with a new vibrance and intensity"
 msgstr "odráží okolní světlo s novou živostí a intenzitou"
 
 #. LIGHTNING={add="it crackles with energy"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1849
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1855
 msgctxt "sphere_flavor"
 msgid "it crackles with energy"
 msgstr "praská energií"
 
 #. LONGEVITY={add="it always seems to be looking far into the distance"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1850
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1856
 msgctxt "sphere_flavor"
 msgid "it always seems to be looking far into the distance"
 msgstr "zdá se, že se vždy dívá do dálky"
 
 #. LOVE={add="it stares longingly at those nearby"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1851
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1857
 msgctxt "sphere_flavor"
 msgid "it stares longingly at those nearby"
 msgstr "toužebně zírá na ty poblíž"
 
 #. LOYALTY={add="it never abandons its companions"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1852
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1858
 msgctxt "sphere_flavor"
 msgid "it never abandons its companions"
 msgstr "nikdy neopouští své společníky"
 
 #. LUCK={add="it changes direction suddenly at times"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1853
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1859
 msgctxt "sphere_flavor"
 msgid "it changes direction suddenly at times"
 msgstr "občas náhle mění směr"
 
 #. LUST={add="it has an unnerving stare"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1854
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1860
 msgctxt "sphere_flavor"
 msgid "it has an unnerving stare"
 msgstr "má znepokojivý pohled"
 
 #. MARRIAGE={add="it heckles those it meets that are not married"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1855
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1861
 msgctxt "sphere_flavor"
 msgid "it heckles those it meets that are not married"
 msgstr "posmívá se těm, kteří nejsou ženatí či vdané"
 
 #. MERCY={add="it always seems like it is on the verge of crying"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1856
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1862
 msgctxt "sphere_flavor"
 msgid "it always seems like it is on the verge of crying"
 msgstr "zdá se, že je stále na pokraji pláče"
 
 #. METALS={add="it appears to have sharp shimmering edges on many parts of its
 #. body"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1857
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1863
 msgctxt "sphere_flavor"
 msgid "it appears to have sharp shimmering edges on many parts of its body"
 msgstr "má ostré třpytivé okraje na mnoha částech těla"
 
 #. MINERALS={add="it has an angular appearance"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1858
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1864
 msgctxt "sphere_flavor"
 msgid "it has an angular appearance"
 msgstr "má hranatý vzhled"
 
 #. MISERY={add="it has a distinctly depressing moan"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1859
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1865
 msgctxt "sphere_flavor"
 msgid "it has a distinctly depressing moan"
 msgstr "má výrazně skličující sténání"
 
 #. MIST={add="it is difficult to see clearly"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1860
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1866
 msgctxt "sphere_flavor"
 msgid "it is difficult to see clearly"
 msgstr "je obtížné ho jasně vidět"
 
 #. MOON={add="it changes color with the phases of the moon"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1861
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1867
 msgctxt "sphere_flavor"
 msgid "it changes color with the phases of the moon"
 msgstr "mění barvu podle fází měsíce"
 
 #. MOUNTAINS={add="it is very solidly built"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1862
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1868
 msgctxt "sphere_flavor"
 msgid "it is very solidly built"
 msgstr "je velmi pevně stavěné"
 
 #. MUCK={add="there is a foul reek about it"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1863
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1869
 msgctxt "sphere_flavor"
 msgid "there is a foul reek about it"
 msgstr "šíří se z něj odporný puch"
 
 #. MURDER={add="it cannot abide anything that lives"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1864
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1870
 msgctxt "sphere_flavor"
 msgid "it cannot abide anything that lives"
 msgstr "nesnese nic živého"
 
 #. MUSIC={add="it sounds clear tones as its body moves in time"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1865
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1871
 msgctxt "sphere_flavor"
 msgid "it sounds clear tones as its body moves in time"
 msgstr "při pohybu vydává čisté tóny"
 
 #. NATURE={add="it seems most at ease when it is outdoors"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1866
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1872
 msgctxt "sphere_flavor"
 msgid "it seems most at ease when it is outdoors"
 msgstr "nejklidnější je venku"
 
 #. NIGHT={add="it eerily reflects the light of the stars and moon"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1867
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1873
 msgctxt "sphere_flavor"
 msgid "it eerily reflects the light of the stars and moon"
 msgstr "děsivě odráží světlo hvězd a měsíce"
@@ -7033,45 +7033,45 @@ msgstr "děsivě odráží světlo hvězd a měsíce"
 #. NIGHTMARES={add="it reminds those that look upon it of their most
 #. unpleasant
 #. memories"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1868
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1874
 msgctxt "sphere_flavor"
 msgid "it reminds those that look upon it of their most unpleasant memories"
 msgstr "připomíná každému jeho nejhorší vzpomínky"
 
 #. OATHS={add="it cannot look directly at somebody that has broken an oath"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1869
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1875
 msgctxt "sphere_flavor"
 msgid "it cannot look directly at somebody that has broken an oath"
 msgstr "nemůže se podívat přímo na někoho, kdo porušil přísahu"
 
 #. OCEANS={add="it always raises a part of its body toward the moon"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1870
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1876
 msgctxt "sphere_flavor"
 msgid "it always raises a part of its body toward the moon"
 msgstr "vždy pozvedá část těla směrem k měsíci"
 
 #. ORDER={add="it moves very stiffly"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1871
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1877
 msgctxt "sphere_flavor"
 msgid "it moves very stiffly"
 msgstr "pohybuje se velmi neohrabaně"
 
 #. PAINTING={add="its surface is always enlivened with a refreshing play of
 #. color"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1872
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1878
 msgctxt "sphere_flavor"
 msgid "its surface is always enlivened with a refreshing play of color"
 msgstr "jeho povrch oživuje osvěžující hra barev"
 
 #. PEACE={add="it has an incredibly calm demeanor"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1873
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1879
 msgctxt "sphere_flavor"
 msgid "it has an incredibly calm demeanor"
 msgstr "má neuvěřitelně klidné vystupování"
 
 #. PERSUASION={add="it rocks back and forth whenever somebody changes their
 #. mind in its presence"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1874
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1880
 msgctxt "sphere_flavor"
 msgid ""
 "it rocks back and forth whenever somebody changes their mind in its presence"
@@ -7081,31 +7081,31 @@ msgstr ""
 
 #. PLANTS={add="it always seems to point toward the sun when it is in the
 #. sky"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1875
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1881
 msgctxt "sphere_flavor"
 msgid "it always seems to point toward the sun when it is in the sky"
 msgstr "vždy ukazuje směrem ke slunci"
 
 #. POETRY={add="it recites verses in a strange language on occasion"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1876
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1882
 msgctxt "sphere_flavor"
 msgid "it recites verses in a strange language on occasion"
 msgstr "čas od času recituje verše v neznámém jazyce"
 
 #. PREGNANCY={add="it appears to be expecting"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1877
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1883
 msgctxt "sphere_flavor"
 msgid "it appears to be expecting"
 msgstr "zdá se, že očekává potomstvo"
 
 #. RAIN={add="it leaves water wherever it goes"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1878
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1884
 msgctxt "sphere_flavor"
 msgid "it leaves water wherever it goes"
 msgstr "zanechává za sebou vodu"
 
 #. RAINBOWS={add="it is strikingly colored"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1879
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1885
 msgctxt "sphere_flavor"
 msgid "it is strikingly colored"
 msgstr "má nápadné zbarvení"
@@ -7113,7 +7113,7 @@ msgstr "má nápadné zbarvení"
 #. REBIRTH={add="it alternates from instant to instant between sluggishness
 #. and
 #. extreme vibrancy"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1880
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1886
 msgctxt "sphere_flavor"
 msgid ""
 "it alternates from instant to instant between sluggishness and extreme "
@@ -7122,116 +7122,116 @@ msgstr ""
 "z okamžiku na okamžik se mění z malátnosti v prudkou, téměř výbušnou živost"
 
 #. REVELRY={add="it moves with a bouncing rhythm"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1881
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1887
 msgctxt "sphere_flavor"
 msgid "it moves with a bouncing rhythm"
 msgstr "pohybuje se v poskakujícím rytmu"
 
 #. REVENGE={add="it has a fixed and unblinking gaze when interacting"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1882
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1888
 msgctxt "sphere_flavor"
 msgid "it has a fixed and unblinking gaze when interacting"
 msgstr "má nehybný, nemrkající pohled při interakci"
 
 #. RIVERS={add="its outer surface seems to flow about its body"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1883
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1889
 msgctxt "sphere_flavor"
 msgid "its outer surface seems to flow about its body"
 msgstr "jeho vnější povrch jako by po těle plynul"
 
 #. RULERSHIP={add="it is hard to disobey"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1884
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1890
 msgctxt "sphere_flavor"
 msgid "it is hard to disobey"
 msgstr "je těžké ho neposlechnout"
 
 #. RUMORS={add="it always nods eagerly when somebody is speaking"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1885
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1891
 msgctxt "sphere_flavor"
 msgid "it always nods eagerly when somebody is speaking"
 msgstr "dychtivě kývá, když někdo mluví"
 
 #. SACRIFICE={add="it inspires those around it to acts of great sacrifice"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1886
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1892
 msgctxt "sphere_flavor"
 msgid "it inspires those around it to acts of great sacrifice"
 msgstr "inspiruje ostatní k velkým obětem"
 
 #. SALT={add="it makes nearby water undrinkable"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1887
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1893
 msgctxt "sphere_flavor"
 msgid "it makes nearby water undrinkable"
 msgstr "znehodnocuje vodu v okolí"
 
 #. SCHOLARSHIP={add="it always seems to be deep in thought"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1888
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1894
 msgctxt "sphere_flavor"
 msgid "it always seems to be deep in thought"
 msgstr "zdá se být neustále hluboce zamyšlené"
 
 #. SEASONS={add="its form is ever-changing"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1889
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1895
 msgctxt "sphere_flavor"
 msgid "its form is ever-changing"
 msgstr "jeho forma se neustále mění"
 
 #. SILENCE={add="it makes absolutely no sound"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1890
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1896
 msgctxt "sphere_flavor"
 msgid "it makes absolutely no sound"
 msgstr "nevydává vůbec žádný zvuk"
 
 #. SKY={add="it has a slowly shifting pattern on its surface"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1891
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1897
 msgctxt "sphere_flavor"
 msgid "it has a slowly shifting pattern on its surface"
 msgstr "má na povrchu pomalu se měnící vzor"
 
 #. SONG={add="it sings beautiful songs endlessly"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1892
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1898
 msgctxt "sphere_flavor"
 msgid "it sings beautiful songs endlessly"
 msgstr "bez konce zpívá krásné písně"
 
 #. SPEECH={add="it pays attention carefully to anybody that is speaking"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1893
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1899
 msgctxt "sphere_flavor"
 msgid "it pays attention carefully to anybody that is speaking"
 msgstr "pozorně naslouchá každému, kdo mluví"
 
 #. STARS={add="it appears to sparkle after night falls"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1894
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1900
 msgctxt "sphere_flavor"
 msgid "it appears to sparkle after night falls"
 msgstr "zdá se, že se třpytí po setmění"
 
 #. STORMS={add="its movement is the sound of wind and rain"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1895
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1901
 msgctxt "sphere_flavor"
 msgid "its movement is the sound of wind and rain"
 msgstr "jeho pohyb zní jako vítr a déšť"
 
 #. STRENGTH={add="it looks solidly built"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1896
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1902
 msgctxt "sphere_flavor"
 msgid "it looks solidly built"
 msgstr "vypadá pevně stavěné"
 
 #. SUICIDE={add="it mutters to itself about death"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1897
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1903
 msgctxt "sphere_flavor"
 msgid "it mutters to itself about death"
 msgstr "mumlá si pro sebe o smrti"
 
 #. SUN={add="it is difficult to look at directly"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1898
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1904
 msgctxt "sphere_flavor"
 msgid "it is difficult to look at directly"
 msgstr "je těžké se na něj dívat přímo"
 
 #. THEFT={add="it always seems to have its attention on the most valuable
 #. object in the area"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1899
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1905
 msgctxt "sphere_flavor"
 msgid ""
 "it always seems to have its attention on the most valuable object in the "
@@ -7239,57 +7239,57 @@ msgid ""
 msgstr "zdá se, že vždy upírá pozornost na nejcennější předmět v okolí"
 
 #. THRALLDOM={add="its movements sound like the rattling of chains"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1900
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1906
 msgctxt "sphere_flavor"
 msgid "its movements sound like the rattling of chains"
 msgstr "jeho pohyb zní jako řinčení řetězů"
 
 #. THUNDER={add="it is incredibly noisy"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1901
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1907
 msgctxt "sphere_flavor"
 msgid "it is incredibly noisy"
 msgstr "je neuvěřitelně hlučné"
 
 #. TORTURE={add="it appears to be covered with sharp hooks and barbs"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1902
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1908
 msgctxt "sphere_flavor"
 msgid "it appears to be covered with sharp hooks and barbs"
 msgstr "vypadá, že je pokryto ostrými háčky a ostny"
 
 #. TRADE={add="it seems most content when a fair wind is blowing"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1903
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1909
 msgctxt "sphere_flavor"
 msgid "it seems most content when a fair wind is blowing"
 msgstr "zdá se nejspokojenější při příznivém větru"
 
 #. TRAVELERS={add="it never stops moving completely"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1904
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1910
 msgctxt "sphere_flavor"
 msgid "it never stops moving completely"
 msgstr "nikdy se zcela nezastaví"
 
 #. TREACHERY={add="it is unsettling to be around"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1905
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1911
 msgctxt "sphere_flavor"
 msgid "it is unsettling to be around"
 msgstr "je znepokojivé být v jeho blízkosti"
 
 #. TREES={add="it is top-heavy"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1906
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1912
 msgctxt "sphere_flavor"
 msgid "it is top-heavy"
 msgstr "má těžký vršek"
 
 #. TRICKERY={add="it has a tendency to laugh quietly to itself every so
 #. often"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1907
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1913
 msgctxt "sphere_flavor"
 msgid "it has a tendency to laugh quietly to itself every so often"
 msgstr "čas od času tiše chichotá samo sobě"
 
 #. TRUTH={add="it tenses up throughout its entire body whenever somebody tells
 #. a falsehood in its presence"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1908
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1914
 msgctxt "sphere_flavor"
 msgid ""
 "it tenses up throughout its entire body whenever somebody tells a falsehood "
@@ -7298,14 +7298,14 @@ msgstr "kdykoli někdo v její přítomnosti zalže, celé její tělo se napne"
 
 #. TWILIGHT={add="it chitters briefly before sunrise and just after
 #. nightfall"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1909
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1915
 msgctxt "sphere_flavor"
 msgid "it chitters briefly before sunrise and just after nightfall"
 msgstr "krátce cvrliká před úsvitem a po setmění"
 
 #. VALOR={add="it always tries to embolden any fighting in its presence with
 #. exhortations of bravery, even its foes"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1910
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1916
 msgctxt "sphere_flavor"
 msgid ""
 "it always tries to embolden any fighting in its presence with exhortations "
@@ -7315,672 +7315,672 @@ msgstr ""
 "statečnosti, a to i své nepřátele"
 
 #. VICTORY={add="it looks very proud of itself"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1911
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1917
 msgctxt "sphere_flavor"
 msgid "it looks very proud of itself"
 msgstr "vypadá velmi pyšně"
 
 #. VOLCANOS={add="it seems to glow brightly from within"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1912
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1918
 msgctxt "sphere_flavor"
 msgid "it seems to glow brightly from within"
 msgstr "zdá se jasně zářit zevnitř"
 
 #. WAR={add="it bellows and cheers without pause"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1913
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1919
 msgctxt "sphere_flavor"
 msgid "it bellows and cheers without pause"
 msgstr "nepřetržitě řve a jásá"
 
 #. WATER={add="it seems to flow as it moves"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1914
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1920
 msgctxt "sphere_flavor"
 msgid "it seems to flow as it moves"
 msgstr "při pohybu jako by plynulo"
 
 #. WEALTH={add="it always seems to be counting something"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1915
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1921
 msgctxt "sphere_flavor"
 msgid "it always seems to be counting something"
 msgstr "zdá se, že stále něco počítá"
 
 #. WEATHER={add="it changes appearance based on the clouds and precipitation
 #. above"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1916
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1922
 msgctxt "sphere_flavor"
 msgid "it changes appearance based on the clouds and precipitation above"
 msgstr "mění svůj vzhled podle oblaků a srážek nad sebou"
 
 #. WIND={add="it is surrounded by an everpresent rush of wind"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1917
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1923
 msgctxt "sphere_flavor"
 msgid "it is surrounded by an everpresent rush of wind"
 msgstr "je obklopeno neustálým prouděním větru"
 
 #. WISDOM={add="it acts with unwavering calm"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1918
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1924
 msgctxt "sphere_flavor"
 msgid "it acts with unwavering calm"
 msgstr "jedná s neochvějným klidem"
 
 #. WRITING={add="it is covered with divine writing"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1919
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1925
 msgctxt "sphere_flavor"
 msgid "it is covered with divine writing"
 msgstr "je pokryto božským písmem"
 
 #. YOUTH={add="it appears spry and vigorous"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1920
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1926
 msgctxt "sphere_flavor"
 msgid "it appears spry and vigorous"
 msgstr "působí čile a energicky"
 
 #. local end_str=" It was created by "
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1925
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1931
 msgid " It was created by "
 msgstr " Vytvořil ji"
 
 #. if hf.gender==1 then add_desc("goddess")
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1931
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1937
 msgid "goddess"
 msgstr "bohyně"
 
 #. elseif hf.gender==0 then add_desc("god")
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1932
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1938
 msgid "god"
 msgstr "bůh"
 
 #. else add_desc("deity") end
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1933
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1939
 msgid "deity"
 msgstr "božstvo"
 
 #. add_desc("an unknown deity")
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1937
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1943
 msgid "an unknown deity"
 msgstr "neznámé božstvo"
 
 #. add_desc(" and is of a part with ")
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1944
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1950
 msgid " and is of a part with "
 msgstr " a je součástí"
 
 #. {"Angel","Angels","angelic"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1958
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1964
 msgctxt "angel_names_humanoid_warrior"
 msgid "Angel"
 msgstr "Anděl"
 
 #. {"Angel","Angels","angelic"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1958
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1964
 msgctxt "angel_names_humanoid_warrior"
 msgid "Angels"
 msgstr "Andělé"
 
 #. {"Angel","Angels","angelic"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1958
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1964
 msgctxt "angel_names_humanoid_warrior"
 msgid "angelic"
 msgstr "andělský"
 
 #. {"Soldier","Soldiers","soldier"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1959
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1965
 msgctxt "angel_names_humanoid_warrior"
 msgid "Soldier"
 msgstr "Voják"
 
 #. {"Soldier","Soldiers","soldier"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1959
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1965
 msgctxt "angel_names_humanoid_warrior"
 msgid "Soldiers"
 msgstr "Vojáci"
 
 #. {"Soldier","Soldiers","soldier"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1959
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1965
 msgctxt "angel_names_humanoid_warrior"
 msgid "soldier"
 msgstr "voják"
 
 #. {"Warrior","Warriors","warrior"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1960
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1966
 msgctxt "angel_names_humanoid_warrior"
 msgid "Warrior"
 msgstr "Válečník"
 
 #. {"Warrior","Warriors","warrior"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1960
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1966
 msgctxt "angel_names_humanoid_warrior"
 msgid "Warriors"
 msgstr "Válečníci"
 
 #. {"Warrior","Warriors","warrior"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1960
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1966
 msgctxt "angel_names_humanoid_warrior"
 msgid "warrior"
 msgstr "válečník"
 
 #. {"Champion","Champions","champion"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1961
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1967
 msgctxt "angel_names_humanoid_warrior"
 msgid "Champion"
 msgstr "Šampión"
 
 #. {"Champion","Champions","champion"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1961
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1967
 msgctxt "angel_names_humanoid_warrior"
 msgid "Champions"
 msgstr "Šampióni"
 
 #. {"Champion","Champions","champion"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1961
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1967
 msgctxt "angel_names_humanoid_warrior"
 msgid "champion"
 msgstr "šampión"
 
 #. {"Fighter","Fighters","fighter"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1962
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1968
 msgctxt "angel_names_humanoid_warrior"
 msgid "Fighter"
 msgstr "Bojovník"
 
 #. {"Fighter","Fighters","fighter"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1962
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1968
 msgctxt "angel_names_humanoid_warrior"
 msgid "Fighters"
 msgstr "Bojovníci"
 
 #. {"Fighter","Fighters","fighter"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1962
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1968
 msgctxt "angel_names_humanoid_warrior"
 msgid "fighter"
 msgstr "bojovník"
 
 #. {"Guardian","Guardians","guardian"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1963
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1969
 msgctxt "angel_names_humanoid_warrior"
 msgid "Guardian"
 msgstr "Strážce"
 
 #. {"Guardian","Guardians","guardian"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1963
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1969
 msgctxt "angel_names_humanoid_warrior"
 msgid "Guardians"
 msgstr "Strážci"
 
 #. {"Guardian","Guardians","guardian"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1963
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1969
 msgctxt "angel_names_humanoid_warrior"
 msgid "guardian"
 msgstr "strážce"
 
 #. {"Spirit","Spirits","spirit"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1964
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1970
 msgctxt "angel_names_humanoid_warrior"
 msgid "Spirit"
 msgstr "Duch"
 
 #. {"Spirit","Spirits","spirit"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1964
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1970
 msgctxt "angel_names_humanoid_warrior"
 msgid "Spirits"
 msgstr "Duchové"
 
 #. {"Spirit","Spirits","spirit"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1964
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1970
 msgctxt "angel_names_humanoid_warrior"
 msgid "spirit"
 msgstr "duch"
 
 #. {"Messenger","Messengers","messenger"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1965
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1971
 msgctxt "angel_names_humanoid_warrior"
 msgid "Messenger"
 msgstr "Posel"
 
 #. {"Messenger","Messengers","messenger"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1965
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1971
 msgctxt "angel_names_humanoid_warrior"
 msgid "Messengers"
 msgstr "Poslové"
 
 #. {"Messenger","Messengers","messenger"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1965
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1971
 msgctxt "angel_names_humanoid_warrior"
 msgid "messenger"
 msgstr "posel"
 
 #. {"Slayer","Slayers","slayer"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1966
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1972
 msgctxt "angel_names_humanoid_warrior"
 msgid "Slayer"
 msgstr "Zabiják"
 
 #. {"Slayer","Slayers","slayer"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1966
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1972
 msgctxt "angel_names_humanoid_warrior"
 msgid "Slayers"
 msgstr "Zabijáci"
 
 #. {"Slayer","Slayers","slayer"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1966
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1972
 msgctxt "angel_names_humanoid_warrior"
 msgid "slayer"
 msgstr "zabiják"
 
 #. {"Enforcer","Enforcers","enforcer"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1967
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1973
 msgctxt "angel_names_humanoid_warrior"
 msgid "Enforcer"
 msgstr "Vykonavatel"
 
 #. {"Enforcer","Enforcers","enforcer"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1967
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1973
 msgctxt "angel_names_humanoid_warrior"
 msgid "Enforcers"
 msgstr "Vykonavatelé"
 
 #. {"Enforcer","Enforcers","enforcer"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1967
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1973
 msgctxt "angel_names_humanoid_warrior"
 msgid "enforcer"
 msgstr "vykonavatel"
 
 #. {"Beast","Beasts","beast"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1971
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1977
 msgctxt "angel_names_great_beast"
 msgid "Beast"
 msgstr "Bestie"
 
 #. {"Beast","Beasts","beast"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1971
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1977
 msgctxt "angel_names_great_beast"
 msgid "Beasts"
 msgstr "Bestie"
 
 #. {"Beast","Beasts","beast"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1971
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1977
 msgctxt "angel_names_great_beast"
 msgid "beast"
 msgstr "bestie"
 
 #. {"Behemoth","Behemoths","behemoth"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1972
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1978
 msgctxt "angel_names_great_beast"
 msgid "Behemoth"
 msgstr "Behemot"
 
 #. {"Behemoth","Behemoths","behemoth"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1972
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1978
 msgctxt "angel_names_great_beast"
 msgid "Behemoths"
 msgstr "Behemoti"
 
 #. {"Behemoth","Behemoths","behemoth"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1972
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1978
 msgctxt "angel_names_great_beast"
 msgid "behemoth"
 msgstr "behemot"
 
 #. {"Harbinger","Harbingers","harbinger"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1973
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1979
 msgctxt "angel_names_great_beast"
 msgid "Harbinger"
 msgstr "Věstec"
 
 #. {"Harbinger","Harbingers","harbinger"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1973
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1979
 msgctxt "angel_names_great_beast"
 msgid "Harbingers"
 msgstr "Věstci"
 
 #. {"Harbinger","Harbingers","harbinger"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1973
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1979
 msgctxt "angel_names_great_beast"
 msgid "harbinger"
 msgstr "věstec"
 
 #. {"Monster","Monsters","monster"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1974
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1980
 msgctxt "angel_names_great_beast"
 msgid "Monster"
 msgstr "Monstrum"
 
 #. {"Monster","Monsters","monster"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1974
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1980
 msgctxt "angel_names_great_beast"
 msgid "Monsters"
 msgstr "Monstra"
 
 #. {"Monster","Monsters","monster"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1974
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1980
 msgctxt "angel_names_great_beast"
 msgid "monster"
 msgstr "monstrum"
 
 #. {"Destroyer","Destroyers","destroyer"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1975
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1981
 msgctxt "angel_names_great_beast"
 msgid "Destroyer"
 msgstr "Ničitel"
 
 #. {"Destroyer","Destroyers","destroyer"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1975
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1981
 msgctxt "angel_names_great_beast"
 msgid "Destroyers"
 msgstr "Ničitelé"
 
 #. {"Destroyer","Destroyers","destroyer"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1975
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1981
 msgctxt "angel_names_great_beast"
 msgid "destroyer"
 msgstr "ničitel"
 
 #. {"Doom","Dooms","doom"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1976
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1982
 msgctxt "angel_names_great_beast"
 msgid "Doom"
 msgstr "Zkáza"
 
 #. {"Doom","Dooms","doom"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1976
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1982
 msgctxt "angel_names_great_beast"
 msgid "Dooms"
 msgstr "Zkázy"
 
 #. {"Doom","Dooms","doom"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1976
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1982
 msgctxt "angel_names_great_beast"
 msgid "doom"
 msgstr "zkáza"
 
 #. {"Bane","Banes","bane"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1977
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1983
 msgctxt "angel_names_great_beast"
 msgid "Bane"
 msgstr "Zhouba"
 
 #. {"Bane","Banes","bane"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1977
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1983
 msgctxt "angel_names_great_beast"
 msgid "Banes"
 msgstr "Zhoubci"
 
 #. {"Bane","Banes","bane"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1977
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1983
 msgctxt "angel_names_great_beast"
 msgid "bane"
 msgstr "zhouba"
 
 #. {"Catastrophe","Catastrophes","catastrophe"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1978
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1984
 msgctxt "angel_names_great_beast"
 msgid "Catastrophe"
 msgstr "Katastrofa"
 
 #. {"Catastrophe","Catastrophes","catastrophe"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1978
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1984
 msgctxt "angel_names_great_beast"
 msgid "Catastrophes"
 msgstr "Katastrofy"
 
 #. {"Catastrophe","Catastrophes","catastrophe"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1978
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1984
 msgctxt "angel_names_great_beast"
 msgid "catastrophe"
 msgstr "katastrofa"
 
 #. {"Ruination","Ruinations","ruination"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1979
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1985
 msgctxt "angel_names_great_beast"
 msgid "Ruination"
 msgstr "Zkáza"
 
 #. {"Ruination","Ruinations","ruination"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1979
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1985
 msgctxt "angel_names_great_beast"
 msgid "Ruinations"
 msgstr "Zkázy"
 
 #. {"Ruination","Ruinations","ruination"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1979
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1985
 msgctxt "angel_names_great_beast"
 msgid "ruination"
 msgstr "zkáza"
 
 #. {"Judgment","Judgments","judgment"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1980
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1986
 msgctxt "angel_names_great_beast"
 msgid "Judgment"
 msgstr "Soud"
 
 #. {"Judgment","Judgments","judgment"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1980
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1986
 msgctxt "angel_names_great_beast"
 msgid "Judgments"
 msgstr "Soudy"
 
 #. {"Judgment","Judgments","judgment"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1980
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1986
 msgctxt "angel_names_great_beast"
 msgid "judgment"
 msgstr "soud"
 
 #. {"Servant","Servants","servant"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1984
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1990
 msgctxt "angel_names_humanoid_generic"
 msgid "Servant"
 msgstr "Služebník"
 
 #. {"Servant","Servants","servant"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1984
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1990
 msgctxt "angel_names_humanoid_generic"
 msgid "Servants"
 msgstr "Služebníci"
 
 #. {"Servant","Servants","servant"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1984
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1990
 msgctxt "angel_names_humanoid_generic"
 msgid "servant"
 msgstr "služebník"
 
 #. {"Assistant","Assistants","assistant"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1985
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1991
 msgctxt "angel_names_humanoid_generic"
 msgid "Assistant"
 msgstr "Asistent"
 
 #. {"Assistant","Assistants","assistant"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1985
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1991
 msgctxt "angel_names_humanoid_generic"
 msgid "Assistants"
 msgstr "Asistenti"
 
 #. {"Assistant","Assistants","assistant"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1985
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1991
 msgctxt "angel_names_humanoid_generic"
 msgid "assistant"
 msgstr "asistent"
 
 #. {"Attendant","Attendants","attendant"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1986
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1992
 msgctxt "angel_names_humanoid_generic"
 msgid "Attendant"
 msgstr "Doprovod"
 
 #. {"Attendant","Attendants","attendant"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1986
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1992
 msgctxt "angel_names_humanoid_generic"
 msgid "Attendants"
 msgstr "Doprovody"
 
 #. {"Attendant","Attendants","attendant"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1986
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1992
 msgctxt "angel_names_humanoid_generic"
 msgid "attendant"
 msgstr "doprovod"
 
 #. {"Minion","Minions","minion"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1987
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1993
 msgctxt "angel_names_humanoid_generic"
 msgid "Minion"
 msgstr "Poskok"
 
 #. {"Minion","Minions","minion"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1987
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1993
 msgctxt "angel_names_humanoid_generic"
 msgid "Minions"
 msgstr "Poskoci"
 
 #. {"Minion","Minions","minion"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1987
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1993
 msgctxt "angel_names_humanoid_generic"
 msgid "minion"
 msgstr "poskok"
 
 #. {"Helper","Helpers","helper"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1988
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1994
 msgctxt "angel_names_humanoid_generic"
 msgid "Helper"
 msgstr "Pomocník"
 
 #. {"Helper","Helpers","helper"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1988
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1994
 msgctxt "angel_names_humanoid_generic"
 msgid "Helpers"
 msgstr "Pomocníci"
 
 #. {"Helper","Helpers","helper"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1988
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1994
 msgctxt "angel_names_humanoid_generic"
 msgid "helper"
 msgstr "pomocník"
 
 #. {"Worker","Workers","worker"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1989
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1995
 msgctxt "angel_names_humanoid_generic"
 msgid "Worker"
 msgstr "Dělník"
 
 #. {"Worker","Workers","worker"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1989
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1995
 msgctxt "angel_names_humanoid_generic"
 msgid "Workers"
 msgstr "Dělníci"
 
 #. {"Worker","Workers","worker"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1989
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1995
 msgctxt "angel_names_humanoid_generic"
 msgid "worker"
 msgstr "dělník"
 
 #. {"Hand","Hands","hand"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1990
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1996
 msgctxt "angel_names_humanoid_generic"
 msgid "Hand"
 msgstr "Ruka"
 
 #. {"Hand","Hands","hand"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1990
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1996
 msgctxt "angel_names_humanoid_generic"
 msgid "Hands"
 msgstr "Ruce"
 
 #. {"Hand","Hands","hand"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1990
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1996
 msgctxt "angel_names_humanoid_generic"
 msgid "hand"
 msgstr "ruka"
 
 #. {"Being","Beings","being"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1991
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1997
 msgctxt "angel_names_humanoid_generic"
 msgid "Being"
 msgstr "Bytost"
 
 #. {"Being","Beings","being"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1991
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1997
 msgctxt "angel_names_humanoid_generic"
 msgid "Beings"
 msgstr "Bytosti"
 
 #. {"Being","Beings","being"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1991
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1997
 msgctxt "angel_names_humanoid_generic"
 msgid "being"
 msgstr "bytost"
 
 #. {"Puppet","Puppets","puppet"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1992
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1998
 msgctxt "angel_names_humanoid_generic"
 msgid "Puppet"
 msgstr "Loutka"
 
 #. {"Puppet","Puppets","puppet"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1992
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1998
 msgctxt "angel_names_humanoid_generic"
 msgid "Puppets"
 msgstr "Loutky"
 
 #. {"Puppet","Puppets","puppet"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1992
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1998
 msgctxt "angel_names_humanoid_generic"
 msgid "puppet"
 msgstr "loutka"
 
 #. {"Pawn","Pawns","pawn"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1993
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1999
 msgctxt "angel_names_humanoid_generic"
 msgid "Pawn"
 msgstr "Pěšák"
 
 #. {"Pawn","Pawns","pawn"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1993
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1999
 msgctxt "angel_names_humanoid_generic"
 msgid "Pawns"
 msgstr "Pěšáci"
 
 #. {"Pawn","Pawns","pawn"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1993
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1999
 msgctxt "angel_names_humanoid_generic"
 msgid "pawn"
 msgstr "pěšák"
 
 #. {"Retainer","Retainers","retainer"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1994
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:2000
 msgctxt "angel_names_humanoid_generic"
 msgid "Retainer"
 msgstr "Podřízený"
 
 #. {"Retainer","Retainers","retainer"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1994
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:2000
 msgctxt "angel_names_humanoid_generic"
 msgid "Retainers"
 msgstr "Podřízení"
 
 #. {"Retainer","Retainers","retainer"}
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:1994
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:2000
 msgctxt "angel_names_humanoid_generic"
 msgid "retainer"
 msgstr "podřízený"
 
 #. sickness_name="divine sickness"
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:2082
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:2156
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:2232
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:2088
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:2162
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:2238
 msgid "divine sickness"
 msgstr "božská nemoc"
 
 #. name_string="humanoid"
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:2117
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:2190
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:2123
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:2196
 msgctxt "rcp"
 msgid "humanoid"
 msgstr "humanoid"
 
 #. if not add_tbl then add_tbl={add="it is a divine being"} end
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:2136
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:2209
-#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:2275
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:2142
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:2215
+#: data/vanilla/vanilla_procedural/scripts/generators/creatures.lua:2281
 msgid "it is a divine being"
 msgstr "je to božská bytost"
 
