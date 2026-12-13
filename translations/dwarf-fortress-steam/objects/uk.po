@@ -4273,7 +4273,7 @@ msgstr "[TISSUE_NAME:шкіра:NP]"
 
 msgctxt "TISSUE_TEMPLATE:FAT_TEMPLATE"
 msgid "[TISSUE_NAME:fat:NP]"
-msgstr "[TISSUE_NAME:жир:NP]"
+msgstr "[TISSUE_NAME:жир:жири]"
 
 msgctxt "TISSUE_TEMPLATE:MUSCLE_TEMPLATE"
 msgid "[TISSUE_NAME:muscle:muscles]"
@@ -4285,7 +4285,7 @@ msgstr "[TISSUE_NAME:кістка:кістки]"
 
 msgctxt "TISSUE_TEMPLATE:SHELL_TEMPLATE"
 msgid "[TISSUE_NAME:shell:NP]"
-msgstr "[TISSUE_NAME:панцир:NP]"
+msgstr "[TISSUE_NAME:панцир:панцирі]"
 
 msgctxt "TISSUE_TEMPLATE:HORN_TEMPLATE"
 msgid "[TISSUE_NAME:horn:NP]"
@@ -4297,7 +4297,7 @@ msgstr "[TISSUE_NAME:копито:копита]"
 
 msgctxt "TISSUE_TEMPLATE:CARTILAGE_TEMPLATE"
 msgid "[TISSUE_NAME:cartilage:NP]"
-msgstr "[TISSUE_NAME:хрящ:NP]"
+msgstr "[TISSUE_NAME:хрящ:хрящі]"
 
 msgctxt "TISSUE_TEMPLATE:HAIR_TEMPLATE"
 msgid "[TISSUE_NAME:hair:NP]"
@@ -4337,23 +4337,23 @@ msgstr "[TISSUE_NAME:луска:луска]"
 
 msgctxt "TISSUE_TEMPLATE:NAIL_TEMPLATE"
 msgid "[TISSUE_NAME:nail:NP]"
-msgstr "[TISSUE_NAME:ніготь:NP]"
+msgstr "[TISSUE_NAME:ніготь:нігті]"
 
 msgctxt "TISSUE_TEMPLATE:CLAW_TEMPLATE"
 msgid "[TISSUE_NAME:claw:NP]"
-msgstr "[TISSUE_NAME:пазур:NP]"
+msgstr "[TISSUE_NAME:пазур:пазурі]"
 
 msgctxt "TISSUE_TEMPLATE:TALON_TEMPLATE"
 msgid "[TISSUE_NAME:talon:NP]"
-msgstr "[TISSUE_NAME:великий пазур:NP]"
+msgstr "[TISSUE_NAME:великий пазур:великі пазурі]"
 
 msgctxt "TISSUE_TEMPLATE:TOOTH_TEMPLATE"
 msgid "[TISSUE_NAME:tooth:NP]"
-msgstr "[TISSUE_NAME:зуб:NP]"
+msgstr "[TISSUE_NAME:зуб:зуби]"
 
 msgctxt "TISSUE_TEMPLATE:IVORY_TEMPLATE"
 msgid "[TISSUE_NAME:ivory:NP]"
-msgstr "[TISSUE_NAME:бивні:NP]"
+msgstr "[TISSUE_NAME:бивень:бивні]"
 
 msgctxt "TISSUE_TEMPLATE:EYE_TEMPLATE"
 msgid "[TISSUE_NAME:eye tissue:NP]"
@@ -4449,7 +4449,7 @@ msgstr "[CV_NEW_TAG:CDI:ADV_NAME:Домашня тварина]"
 
 msgctxt "CREATURE_VARIATION:ANIMAL_PERSON"
 msgid "[CV_NEW_TAG:CDI:VERB:pet:pets:pets]"
-msgstr "[CV_NEW_TAG:CDI:VERB:улюбленець:улюбленці:улюбленці]"
+msgstr "[CV_NEW_TAG:CDI:VERB:улюбленець:улюбленці:улюбленця]"
 
 msgctxt "CREATURE_VARIATION:ANIMAL_PERSON_LEGLESS"
 msgid "[CV_NEW_TAG:CDI:ADV_NAME:Pet animal]"
@@ -4457,7 +4457,7 @@ msgstr "[CV_NEW_TAG:CDI:ADV_NAME:Домашня тварина]"
 
 msgctxt "CREATURE_VARIATION:ANIMAL_PERSON_LEGLESS"
 msgid "[CV_NEW_TAG:CDI:VERB:pet:pets:pets]"
-msgstr "[CV_NEW_TAG:CDI:VERB:улюбленець:улюбленці:улюбленці]"
+msgstr "[CV_NEW_TAG:CDI:VERB:улюбленець:улюбленці:улюбленця]"
 
 msgctxt "CREATURE_VARIATION:PUNCH_ATTACK"
 msgid "[CV_NEW_TAG:ATTACK_VERB:punch:punches]"
@@ -7103,7 +7103,7 @@ msgstr "[CASTE_NAME:чоловік-лорікет:чоловіки-лоріке�
 
 msgctxt "CREATURE:LORIKEET_MAN"
 msgid "[CASTE_NAME:lorikeet woman:lorikeet women:lorikeet woman]"
-msgstr ""
+msgstr "[CASTE_NAME:жінка-лорікет:жінки-лорікети:жінка-лорікет]"
 
 msgctxt "CREATURE:LORIKEET_MAN"
 msgid "[NAME:lorikeet man:lorikeet men:lorikeet man]"
@@ -7111,32 +7111,35 @@ msgstr "[NAME:лорікет-людина:лорікети-люди:лоріке
 
 msgctxt "CREATURE:LORIKEET_MAN"
 msgid "[DESCRIPTION:A colorful person with the head and wings of a lorikeet.]"
-msgstr ""
+msgstr "[DESCRIPTION:Барвиста істота з головою та крилами лорікета]"
 
 msgctxt "CREATURE:GIANT_LORIKEET"
 msgid "[NAME:giant lorikeet:giant lorikeets:giant lorikeet]"
-msgstr ""
+msgstr "[NAME:велетенський лорікет:велетенські лорікети:велетенський лорікет]"
 
 msgctxt "CREATURE:GIANT_LORIKEET"
 msgid "[CASTE_NAME:giant lorikeet:giant lorikeets:giant lorikeet]"
 msgstr ""
+"[CASTE_NAME:велетенський лорікет:велетенські лорікети:велетенський лорікет]"
 
 msgctxt "CREATURE:GIANT_LORIKEET"
 msgid ""
 "[GENERAL_CHILD_NAME:giant lorikeet hatchling:giant lorikeet hatchlings]"
 msgstr ""
+"[GENERAL_CHILD_NAME:пташеня велетенського лорікета:пташенята велетенських "
+"лорікетів]"
 
 msgctxt "CREATURE:GIANT_LORIKEET"
 msgid "[DESCRIPTION:A large monster in the shape of a lorikeet.]"
-msgstr ""
+msgstr "[DESCRIPTION:Велике чудовисько у формі лорікета.]"
 
 msgctxt "CREATURE:GIANT_LORIKEET"
 msgid "[PREFSTRING:bright coloration]"
-msgstr ""
+msgstr "[PREFSTRING:яскраве забарвлення]"
 
 msgctxt "CREATURE:GIANT_LORIKEET"
 msgid "[PREFSTRING:playful personalities]"
-msgstr ""
+msgstr "[PREFSTRING:грайливі характери]"
 
 msgctxt "CREATURE:BIRD_WREN"
 msgid "[DESCRIPTION:A tiny brown bird given to singing complex songs.]"
@@ -7145,19 +7148,19 @@ msgstr ""
 
 msgctxt "CREATURE:BIRD_WREN"
 msgid "[NAME:wren:wrens:wren]"
-msgstr ""
+msgstr "[NAME:кропив'янка:кропив'янки:кропив'янка]"
 
 msgctxt "CREATURE:BIRD_WREN"
 msgid "[CASTE_NAME:wren:wrens:wren]"
-msgstr ""
+msgstr "[CASTE_NAME:кропив'янка:кропив'янки:кропив'янка]"
 
 msgctxt "CREATURE:BIRD_WREN"
 msgid "[GENERAL_CHILD_NAME:wren hatchling:wren hatchlings]"
-msgstr ""
+msgstr "[GENERAL_CHILD_NAME:пташеня кропив'янки:пташенята кропив'янок]"
 
 msgctxt "CREATURE:BIRD_WREN"
 msgid "[PREFSTRING:intricate songs]"
-msgstr ""
+msgstr "[PREFSTRING:складні мелодійні пісні]"
 
 msgctxt "CREATURE:BIRD_WREN"
 msgid "[ATTACK_VERB:bite:bites]"
@@ -7165,7 +7168,7 @@ msgstr "[ATTACK_VERB:кусаєте:кусає]"
 
 msgctxt "CREATURE:BIRD_WREN"
 msgid "[ATTACK_VERB:snatch at:snatches at]"
-msgstr ""
+msgstr "[ATTACK_VERB:хапає:хапають]"
 
 msgctxt "CREATURE:BIRD_WREN"
 msgid "[TLCM_NOUN:feathers:PLURAL]"
@@ -7182,38 +7185,45 @@ msgstr "[TLCM_NOUN:очі:PLURAL]"
 msgctxt "CREATURE:WREN_MAN"
 msgid "[CASTE_NAME:wren man:wren men:wren man]"
 msgstr ""
+"[CASTE_NAME:чоловік-кропив'янка:чоловіки-кропив'янки:чоловік-кропив'янка]"
 
 msgctxt "CREATURE:WREN_MAN"
 msgid "[CASTE_NAME:wren woman:wren women:wren woman]"
-msgstr ""
+msgstr "[CASTE_NAME:жінка-кропив'янка:жінки-кропив'янки:жінка-кропив'янка]"
 
 msgctxt "CREATURE:WREN_MAN"
 msgid "[NAME:wren man:wren men:wren man]"
-msgstr ""
+msgstr "[NAME:кропив'янка-людина:кропив'янки-люди:кропив'янка-людина]"
 
 msgctxt "CREATURE:WREN_MAN"
 msgid "[DESCRIPTION:A person with the head and wings of a wren.]"
-msgstr ""
+msgstr "[DESCRIPTION:Людина з головою та крилами кропив'янки.]"
 
 msgctxt "CREATURE:GIANT_WREN"
 msgid "[NAME:giant wren:giant wrens:giant wren]"
 msgstr ""
+"[NAME:велетенська кропив'янка:велетенські кропив'янки:велетенська "
+"кропив'янка]"
 
 msgctxt "CREATURE:GIANT_WREN"
 msgid "[CASTE_NAME:giant wren:giant wrens:giant wren]"
 msgstr ""
+"[CASTE_NAME:велетенська кропив'янка:велетенські кропив'янки:велетенська "
+"кропив'янка]"
 
 msgctxt "CREATURE:GIANT_WREN"
 msgid "[GENERAL_CHILD_NAME:giant wren hatchling:giant wren hatchlings]"
 msgstr ""
+"[GENERAL_CHILD_NAME:пташеня велетенської кропив'янки:пташенята велетенських "
+"кропив'янок]"
 
 msgctxt "CREATURE:GIANT_WREN"
 msgid "[DESCRIPTION:A huge monster in the form of a wren.]"
-msgstr ""
+msgstr "[DESCRIPTION:Величезне чудовисько у формі кропив'янки.]"
 
 msgctxt "CREATURE:GIANT_WREN"
 msgid "[PREFSTRING:intricate songs]"
-msgstr ""
+msgstr "[PREFSTRING:складні мелодійні пісні]"
 
 msgctxt "CREATURE:BIRD_OSPREY"
 msgid ""
@@ -7225,15 +7235,15 @@ msgstr ""
 
 msgctxt "CREATURE:BIRD_OSPREY"
 msgid "[NAME:osprey:ospreys:osprey]"
-msgstr ""
+msgstr "[NAME:скопа:скопи:скопа]"
 
 msgctxt "CREATURE:BIRD_OSPREY"
 msgid "[CASTE_NAME:osprey:ospreys:osprey]"
-msgstr ""
+msgstr "[CASTE_NAME:скопа:скопи:скопа]"
 
 msgctxt "CREATURE:BIRD_OSPREY"
 msgid "[GENERAL_CHILD_NAME:osprey chick:osprey chicks]"
-msgstr ""
+msgstr "[GENERAL_CHILD_NAME:пташеня скопи:пташенята скопи]"
 
 msgctxt "CREATURE:BIRD_OSPREY"
 msgid "[PREFSTRING:fishing ability]"
@@ -7245,7 +7255,7 @@ msgstr "[ATTACK_VERB:кусаєте:кусає]"
 
 msgctxt "CREATURE:BIRD_OSPREY"
 msgid "[ATTACK_VERB:snatch at:snatches at]"
-msgstr ""
+msgstr "[ATTACK_VERB:хапає:хапають]"
 
 msgctxt "CREATURE:BIRD_OSPREY"
 msgid "[TLCM_NOUN:feathers:PLURAL]"
@@ -7261,35 +7271,36 @@ msgstr "[TLCM_NOUN:очі:PLURAL]"
 
 msgctxt "CREATURE:OSPREY_MAN"
 msgid "[CASTE_NAME:osprey man:osprey men:osprey man]"
-msgstr ""
+msgstr "[CASTE_NAME:чоловік-скопа:чоловіки-скопи:чоловік-скопа]"
 
 msgctxt "CREATURE:OSPREY_MAN"
 msgid "[CASTE_NAME:osprey woman:osprey women:osprey woman]"
-msgstr ""
+msgstr "[CASTE_NAME:жінка-скопа:жінки-скопи:жінка-скопа]"
 
 msgctxt "CREATURE:OSPREY_MAN"
 msgid "[NAME:osprey man:osprey men:osprey man]"
-msgstr ""
+msgstr "[NAME:скопа-людина:скопи-люди:скопа-людина]"
 
 msgctxt "CREATURE:OSPREY_MAN"
 msgid "[DESCRIPTION:A person with the head and wings of an osprey.]"
-msgstr ""
+msgstr "[DESCRIPTION:Людина з головою та крилами скопи.]"
 
 msgctxt "CREATURE:GIANT_OSPREY"
 msgid "[NAME:giant osprey:giant ospreys:giant osprey]"
-msgstr ""
+msgstr "[NAME:велетенська скопа:велетенські скопи:велетенська скопа]"
 
 msgctxt "CREATURE:GIANT_OSPREY"
 msgid "[CASTE_NAME:giant osprey:giant ospreys:giant osprey]"
-msgstr ""
+msgstr "[CASTE_NAME:велетенська скопа:велетенські скопи:велетенська скопа]"
 
 msgctxt "CREATURE:GIANT_OSPREY"
 msgid "[GENERAL_CHILD_NAME:giant osprey chick:giant osprey chicks]"
 msgstr ""
+"[GENERAL_CHILD_NAME:пташеня велетенської скопи:пташенята велетенських скоп]"
 
 msgctxt "CREATURE:GIANT_OSPREY"
 msgid "[DESCRIPTION:A large monster in the form of an osprey.]"
-msgstr ""
+msgstr "[DESCRIPTION:Велике чудовисько у формі скопи.]"
 
 msgctxt "CREATURE:GIANT_OSPREY"
 msgid "[PREFSTRING:fishing ability]"
@@ -7305,15 +7316,15 @@ msgstr ""
 
 msgctxt "CREATURE:BIRD_EMU"
 msgid "[NAME:emu:emus:emu]"
-msgstr ""
+msgstr "[NAME:ему:ему:ему]"
 
 msgctxt "CREATURE:BIRD_EMU"
 msgid "[CASTE_NAME:emu:emus:emu]"
-msgstr ""
+msgstr "[CASTE_NAME:ему:ему:ему]"
 
 msgctxt "CREATURE:BIRD_EMU"
 msgid "[GENERAL_CHILD_NAME:emu chick:emu chicks]"
-msgstr ""
+msgstr "[GENERAL_CHILD_NAME:пташеня ему:пташенята ему]"
 
 msgctxt "CREATURE:BIRD_EMU"
 msgid "[PREFSTRING:size]"
@@ -7321,7 +7332,7 @@ msgstr "[PREFSTRING:розмір]"
 
 msgctxt "CREATURE:BIRD_EMU"
 msgid "[PREFSTRING:inquisitive nature]"
-msgstr ""
+msgstr "[PREFSTRING:допитливий характер]"
 
 msgctxt "CREATURE:BIRD_EMU"
 msgid "[ATTACK_VERB:kick:kicks]"
@@ -7345,35 +7356,36 @@ msgstr "[TLCM_NOUN:очі:PLURAL]"
 
 msgctxt "CREATURE:EMU_MAN"
 msgid "[CASTE_NAME:emu man:emu men:emu man]"
-msgstr ""
+msgstr "[CASTE_NAME:чоловік-ему:чоловіки-ему:чоловік-ему]"
 
 msgctxt "CREATURE:EMU_MAN"
 msgid "[CASTE_NAME:emu woman:emu women:emu woman]"
-msgstr ""
+msgstr "[CASTE_NAME:жінка-ему:жінки-ему:жінка-ему]"
 
 msgctxt "CREATURE:EMU_MAN"
 msgid "[NAME:emu man:emu men:emu man]"
-msgstr ""
+msgstr "[NAME:ему-людина:ему-люди:ему-людина]"
 
 msgctxt "CREATURE:EMU_MAN"
 msgid "[DESCRIPTION:A feathered person with the head of an emu.]"
-msgstr ""
+msgstr "[DESCRIPTION:Перната істота з головою ему.]"
 
 msgctxt "CREATURE:GIANT_EMU"
 msgid "[NAME:giant emu:giant emus:giant emu]"
-msgstr ""
+msgstr "[NAME:велетенське ему:велетенські ему:велетенське ему]"
 
 msgctxt "CREATURE:GIANT_EMU"
 msgid "[CASTE_NAME:giant emu:giant emus:giant emu]"
-msgstr ""
+msgstr "[CASTE_NAME:велетенське ему:велетенські ему:велетенське ему]"
 
 msgctxt "CREATURE:GIANT_EMU"
 msgid "[GENERAL_CHILD_NAME:giant emu chick:giant emu chicks]"
 msgstr ""
+"[GENERAL_CHILD_NAME:пташеня велетенського ему:пташенята велетенського ему]"
 
 msgctxt "CREATURE:GIANT_EMU"
 msgid "[DESCRIPTION:A huge monster in the form of an emu.]"
-msgstr ""
+msgstr "[DESCRIPTION:Величезне чудовисько у формі ему]"
 
 msgctxt "CREATURE:GIANT_EMU"
 msgid "[PREFSTRING:size]"
@@ -7381,29 +7393,31 @@ msgstr "[PREFSTRING:розмір]"
 
 msgctxt "CREATURE:GIANT_EMU"
 msgid "[PREFSTRING:inquisitive nature]"
-msgstr ""
+msgstr "[PREFSTRING:допитливий характер]"
 
 msgctxt "CREATURE:BIRD_COCKATIEL"
 msgid ""
 "[DESCRIPTION:A tiny crested parrot.  They are prized as domestic "
 "companions.]"
 msgstr ""
+"[DESCRIPTION:Крихітний чубатий папуга. Його цінують як домашнього "
+"улюбленця.]"
 
 msgctxt "CREATURE:BIRD_COCKATIEL"
 msgid "[NAME:cockatiel:cockatiels:cockatiel]"
-msgstr ""
+msgstr "[NAME:корела:корели:корела]"
 
 msgctxt "CREATURE:BIRD_COCKATIEL"
 msgid "[CASTE_NAME:cockatiel:cockatiels:cockatiel]"
-msgstr ""
+msgstr "[CASTE_NAME:корела:корели:корела]"
 
 msgctxt "CREATURE:BIRD_COCKATIEL"
 msgid "[GENERAL_CHILD_NAME:cockatiel hatchling:cockatiel hatchlings]"
-msgstr ""
+msgstr "[GENERAL_CHILD_NAME:пташеня корели:пташенята корел]"
 
 msgctxt "CREATURE:BIRD_COCKATIEL"
 msgid "[PREFSTRING:crests]"
-msgstr ""
+msgstr "[PREFSTRING:чубчики]"
 
 msgctxt "CREATURE:BIRD_COCKATIEL"
 msgid "[ATTACK_VERB:bite:bites]"
@@ -7411,7 +7425,7 @@ msgstr "[ATTACK_VERB:кусаєте:кусає]"
 
 msgctxt "CREATURE:BIRD_COCKATIEL"
 msgid "[ATTACK_VERB:snatch at:snatches at]"
-msgstr ""
+msgstr "[ATTACK_VERB:хапає:хапають]"
 
 msgctxt "CREATURE:BIRD_COCKATIEL"
 msgid "[TLCM_NOUN:feathers:PLURAL]"
@@ -7427,40 +7441,42 @@ msgstr "[TLCM_NOUN:очі:PLURAL]"
 
 msgctxt "CREATURE:COCKATIEL_MAN"
 msgid "[CASTE_NAME:cockatiel man:cockatiel men:cockatiel man]"
-msgstr ""
+msgstr "[CASTE_NAME:корела-людина:корели-люди:корела-людина]"
 
 msgctxt "CREATURE:COCKATIEL_MAN"
 msgid "[CASTE_NAME:cockatiel woman:cockatiel women:cockatiel woman]"
-msgstr ""
+msgstr "[CASTE_NAME:корела-людина:корели-люди:корела-людина]"
 
 msgctxt "CREATURE:COCKATIEL_MAN"
 msgid "[NAME:cockatiel man:cockatiel men:cockatiel man]"
-msgstr ""
+msgstr "[NAME:корела-людина:корели-люди:корела-людина]"
 
 msgctxt "CREATURE:COCKATIEL_MAN"
 msgid "[DESCRIPTION:A crested person with the head and wings of a cockatiel.]"
-msgstr ""
+msgstr "[DESCRIPTION:Чубата істота з головою та крилами корели.]"
 
 msgctxt "CREATURE:GIANT_COCKATIEL"
 msgid "[NAME:giant cockatiel:giant cockatiels:giant cockatiel]"
-msgstr ""
+msgstr "[NAME:велетенська корела:велетенські корели:велетенська корела]"
 
 msgctxt "CREATURE:GIANT_COCKATIEL"
 msgid "[CASTE_NAME:giant cockatiel:giant cockatiels:giant cockatiel]"
-msgstr ""
+msgstr "[CASTE_NAME:велетенська корела:велетенські корели:велетенська корела]"
 
 msgctxt "CREATURE:GIANT_COCKATIEL"
 msgid ""
 "[GENERAL_CHILD_NAME:giant cockatiel hatchling:giant cockatiel hatchlings]"
 msgstr ""
+"[GENERAL_CHILD_NAME:пташеня велетенської корели:пташенята велетенських "
+"корел]"
 
 msgctxt "CREATURE:GIANT_COCKATIEL"
 msgid "[DESCRIPTION:A large monster in the form of a cockatiel.]"
-msgstr ""
+msgstr "[DESCRIPTION:Велике чудовисько у формі корели.]"
 
 msgctxt "CREATURE:GIANT_COCKATIEL"
 msgid "[PREFSTRING:crests]"
-msgstr ""
+msgstr "[PREFSTRING:чубчики]"
 
 msgctxt "CREATURE:BIRD_LOVEBIRD_PEACH-FACED"
 msgid ""
@@ -7473,21 +7489,27 @@ msgstr ""
 msgctxt "CREATURE:BIRD_LOVEBIRD_PEACH-FACED"
 msgid "[NAME:peach-faced lovebird:peach-faced lovebirds:peach-faced lovebird]"
 msgstr ""
+"[NAME:рожевощокий нерозлучник:рожевощокі нерозлучники:рожевощокий "
+"нерозлучник]"
 
 msgctxt "CREATURE:BIRD_LOVEBIRD_PEACH-FACED"
 msgid ""
 "[CASTE_NAME:peach-faced lovebird:peach-faced lovebirds:peach-faced lovebird]"
 msgstr ""
+"[CASTE_NAME:рожевощокий нерозлучник:рожевощокі нерозлучники:рожевощокий "
+"нерозлучник]"
 
 msgctxt "CREATURE:BIRD_LOVEBIRD_PEACH-FACED"
 msgid ""
 "[GENERAL_CHILD_NAME:peach-faced lovebird hatchling:peach-faced lovebird "
 "hatchlings]"
 msgstr ""
+"[GENERAL_CHILD_NAME:пташеня рожевощокого нерозлучника:пташенята рожевощоких "
+"нерозлучників]"
 
 msgctxt "CREATURE:BIRD_LOVEBIRD_PEACH-FACED"
 msgid "[PREFSTRING:loving nature]"
-msgstr ""
+msgstr "[PREFSTRING:любляча натура]"
 
 msgctxt "CREATURE:BIRD_LOVEBIRD_PEACH-FACED"
 msgid "[ATTACK_VERB:bite:bites]"
@@ -7495,7 +7517,7 @@ msgstr "[ATTACK_VERB:кусаєте:кусає]"
 
 msgctxt "CREATURE:BIRD_LOVEBIRD_PEACH-FACED"
 msgid "[ATTACK_VERB:snatch at:snatches at]"
-msgstr ""
+msgstr "[ATTACK_VERB:хапає:хапають]"
 
 msgctxt "CREATURE:BIRD_LOVEBIRD_PEACH-FACED"
 msgid "[TLCM_NOUN:feathers:PLURAL]"
@@ -7514,51 +7536,65 @@ msgid ""
 "[CASTE_NAME:peach-faced lovebird man:peach-faced lovebird men:peach-faced "
 "lovebird man]"
 msgstr ""
+"[CASTE_NAME:рожевощокий нерозлучник-людина:рожевощокі нерозлучники-"
+"люди:рожевощокий нерозлучник-людина]"
 
 msgctxt "CREATURE:PEACH-FACED_LOVEBIRD_MAN"
 msgid ""
 "[CASTE_NAME:peach-faced lovebird woman:peach-faced lovebird women:peach-"
 "faced lovebird woman]"
 msgstr ""
+"[CASTE_NAME:рожевощокий нерозлучник-людина:рожевощокі нерозлучники-"
+"люди:рожевощокий нерозлучник-людина]"
 
 msgctxt "CREATURE:PEACH-FACED_LOVEBIRD_MAN"
 msgid ""
 "[NAME:peach-faced lovebird man:peach-faced lovebird men:peach-faced lovebird"
 " man]"
 msgstr ""
+"[NAME:рожевощокий нерозлучник-людина:рожевощокі нерозлучники-"
+"люди:рожевощокий нерозлучник-людина]"
 
 msgctxt "CREATURE:PEACH-FACED_LOVEBIRD_MAN"
 msgid ""
 "[DESCRIPTION:A colorful person with the head and wings of a peach-faced "
 "lovebird.]"
 msgstr ""
+"[DESCRIPTION:Барвиста істота з головою та крилами рожевощокого "
+"нерозлучника.]"
 
 msgctxt "CREATURE:GIANT_PEACH-FACED_LOVEBIRD"
 msgid ""
 "[NAME:giant peach-faced lovebird:giant peach-faced lovebirds:giant peach-"
 "faced lovebird]"
 msgstr ""
+"[NAME:велетенський рожевощокий нерозлучник:велетенські рожевощокі "
+"нерозлучники:велетенський рожевощокий нерозлучник]"
 
 msgctxt "CREATURE:GIANT_PEACH-FACED_LOVEBIRD"
 msgid ""
 "[CASTE_NAME:giant peach-faced lovebird:giant peach-faced lovebirds:giant "
 "peach-faced lovebird]"
 msgstr ""
+"[CASTE_NAME:велетенський рожевощокий нерозлучник:велетенські рожевощокі "
+"нерозлучники:велетенський рожевощокий нерозлучник]"
 
 msgctxt "CREATURE:GIANT_PEACH-FACED_LOVEBIRD"
 msgid ""
 "[GENERAL_CHILD_NAME:giant peach-faced lovebird hatchling:giant peach-faced "
 "lovebird hatchlings]"
 msgstr ""
+"[GENERAL_CHILD_NAME:пташеня велетенського рожевощокого "
+"нерозлучника:пташенята велетенських рожевощоких нерозлучників]"
 
 msgctxt "CREATURE:GIANT_PEACH-FACED_LOVEBIRD"
 msgid ""
 "[DESCRIPTION:A huge monster taking the shape of a peach-faced lovebird.]"
-msgstr ""
+msgstr "[DESCRIPTION:Величезне чудовисько у формі рожевощокого нерозлучника.]"
 
 msgctxt "CREATURE:GIANT_PEACH-FACED_LOVEBIRD"
 msgid "[PREFSTRING:loving nature]"
-msgstr ""
+msgstr "[PREFSTRING:любляча натура]"
 
 msgctxt "CREATURE:BIRD_MAGPIE"
 msgid ""
@@ -7570,15 +7606,15 @@ msgstr ""
 
 msgctxt "CREATURE:BIRD_MAGPIE"
 msgid "[NAME:magpie:magpies:magpie]"
-msgstr ""
+msgstr "[NAME:сорока:сороки:сорока]"
 
 msgctxt "CREATURE:BIRD_MAGPIE"
 msgid "[CASTE_NAME:magpie:magpies:magpie]"
-msgstr ""
+msgstr "[CASTE_NAME:сорока:сороки:сорока]"
 
 msgctxt "CREATURE:BIRD_MAGPIE"
 msgid "[GENERAL_CHILD_NAME:magpie hatchling:magpie hatchlings]"
-msgstr ""
+msgstr "[GENERAL_CHILD_NAME:пташеня сороки:пташенята сорок]"
 
 msgctxt "CREATURE:BIRD_MAGPIE"
 msgid "[PREFSTRING:intelligence]"
@@ -7594,7 +7630,7 @@ msgstr "[ATTACK_VERB:кусаєте:кусає]"
 
 msgctxt "CREATURE:BIRD_MAGPIE"
 msgid "[ATTACK_VERB:snatch at:snatches at]"
-msgstr ""
+msgstr "[ATTACK_VERB:хапає:хапають]"
 
 msgctxt "CREATURE:BIRD_MAGPIE"
 msgid "[TLCM_NOUN:feathers:PLURAL]"
@@ -7610,35 +7646,37 @@ msgstr "[TLCM_NOUN:очі:PLURAL]"
 
 msgctxt "CREATURE:MAGPIE_MAN"
 msgid "[CASTE_NAME:magpie man:magpie men:magpie man]"
-msgstr ""
+msgstr "[CASTE_NAME:сорока-людина:сороки-люди:сорока-людина]"
 
 msgctxt "CREATURE:MAGPIE_MAN"
 msgid "[CASTE_NAME:magpie woman:magpie women:magpie woman]"
-msgstr ""
+msgstr "[CASTE_NAME:сорока-людина:сороки-люди:сорока-людина]"
 
 msgctxt "CREATURE:MAGPIE_MAN"
 msgid "[NAME:magpie man:magpie men:magpie man]"
-msgstr ""
+msgstr "[NAME:сорока-людина:сороки-люди:сорока-людина]"
 
 msgctxt "CREATURE:MAGPIE_MAN"
 msgid "[DESCRIPTION:A person with the head and wings of a magpie.]"
-msgstr ""
+msgstr "[DESCRIPTION:Людина з головою та крилами сороки.]"
 
 msgctxt "CREATURE:GIANT_MAGPIE"
 msgid "[NAME:giant magpie:giant magpies:giant magpie]"
-msgstr ""
+msgstr "[NAME:велетенська сорока:велетенські сороки:велетенська сорока]"
 
 msgctxt "CREATURE:GIANT_MAGPIE"
 msgid "[CASTE_NAME:giant magpie:giant magpies:giant magpie]"
-msgstr ""
+msgstr "[CASTE_NAME:велетенська сорока:велетенські сороки:велетенська сорока]"
 
 msgctxt "CREATURE:GIANT_MAGPIE"
 msgid "[GENERAL_CHILD_NAME:giant magpie hatchling:giant magpie hatchlings]"
 msgstr ""
+"[GENERAL_CHILD_NAME:пташеня велетенської сороки:пташенята велетенських "
+"сорок]"
 
 msgctxt "CREATURE:GIANT_MAGPIE"
 msgid "[DESCRIPTION:A huge monster in the shape of a magpie.]"
-msgstr ""
+msgstr "[DESCRIPTION:Величезне чудовисько у формі сороки.]"
 
 msgctxt "CREATURE:GIANT_MAGPIE"
 msgid "[PREFSTRING:intelligence]"
@@ -7658,15 +7696,15 @@ msgstr ""
 
 msgctxt "CREATURE:BIRD_KESTREL"
 msgid "[NAME:kestrel:kestrels:kestrel]"
-msgstr ""
+msgstr "[NAME:боривітер:боривітри:боривітер]"
 
 msgctxt "CREATURE:BIRD_KESTREL"
 msgid "[CASTE_NAME:kestrel:kestrels:kestrel]"
-msgstr ""
+msgstr "[CASTE_NAME:боривітер:боривітри:боривітер]"
 
 msgctxt "CREATURE:BIRD_KESTREL"
 msgid "[GENERAL_CHILD_NAME:kestrel chick:kestrel chicks]"
-msgstr ""
+msgstr "[GENERAL_CHILD_NAME:пташеня боривітра:пташенята боривітрів]"
 
 msgctxt "CREATURE:BIRD_KESTREL"
 msgid "[PREFSTRING:coloration]"
@@ -7682,7 +7720,7 @@ msgstr "[ATTACK_VERB:кусаєте:кусає]"
 
 msgctxt "CREATURE:BIRD_KESTREL"
 msgid "[ATTACK_VERB:snatch at:snatches at]"
-msgstr ""
+msgstr "[ATTACK_VERB:хапає:хапають]"
 
 msgctxt "CREATURE:BIRD_KESTREL"
 msgid "[TLCM_NOUN:feathers:PLURAL]"
@@ -7698,35 +7736,40 @@ msgstr "[TLCM_NOUN:очі:PLURAL]"
 
 msgctxt "CREATURE:KESTREL_MAN"
 msgid "[CASTE_NAME:kestrel man:kestrel men:kestrel man]"
-msgstr ""
+msgstr "[CASTE_NAME:боривітер-людина:боривітри-люди:боривітер-людина]"
 
 msgctxt "CREATURE:KESTREL_MAN"
 msgid "[CASTE_NAME:kestrel woman:kestrel women:kestrel woman]"
-msgstr ""
+msgstr "[CASTE_NAME:боривітер-людина:боривітри-люди:боривітер-людина]"
 
 msgctxt "CREATURE:KESTREL_MAN"
 msgid "[NAME:kestrel man:kestrel men:kestrel man]"
-msgstr ""
+msgstr "[NAME:боривітер-людина:боривітри-люди:боривітер-людина]"
 
 msgctxt "CREATURE:KESTREL_MAN"
 msgid "[DESCRIPTION:A person with the head and wings of a kestrel.]"
-msgstr ""
+msgstr "[DESCRIPTION:Людина з головою та крилами боривітра.]"
 
 msgctxt "CREATURE:GIANT_KESTREL"
 msgid "[NAME:giant kestrel:giant kestrels:giant kestrel]"
 msgstr ""
+"[NAME:велетенський боривітер:велетенські боривітри:велетенський боривітер]"
 
 msgctxt "CREATURE:GIANT_KESTREL"
 msgid "[CASTE_NAME:giant kestrel:giant kestrels:giant kestrel]"
 msgstr ""
+"[CASTE_NAME:велетенський боривітер:велетенські боривітри:велетенський "
+"боривітер]"
 
 msgctxt "CREATURE:GIANT_KESTREL"
 msgid "[GENERAL_CHILD_NAME:giant kestrel chick:giant kestrel chicks]"
 msgstr ""
+"[GENERAL_CHILD_NAME:пташеня велетенського боривітра:пташенята велетенських "
+"боривітрів]"
 
 msgctxt "CREATURE:GIANT_KESTREL"
 msgid "[DESCRIPTION:A huge monster in the shape of a kestrel.]"
-msgstr ""
+msgstr "[DESCRIPTION:Величезне чудовисько у формі боривітра.]"
 
 msgctxt "CREATURE:GIANT_KESTREL"
 msgid "[PREFSTRING:coloration]"
@@ -7746,19 +7789,19 @@ msgstr ""
 
 msgctxt "CREATURE:BIRD_ALBATROSS"
 msgid "[NAME:albatross:albatrosses:albatross]"
-msgstr ""
+msgstr "[NAME:альбатрос:альбатроси:альбатрос]"
 
 msgctxt "CREATURE:BIRD_ALBATROSS"
 msgid "[CASTE_NAME:albatross:albatrosses:albatross]"
-msgstr ""
+msgstr "[CASTE_NAME:альбатрос:альбатроси:альбатрос]"
 
 msgctxt "CREATURE:BIRD_ALBATROSS"
 msgid "[GENERAL_CHILD_NAME:albatross hatchling:albatross hatchlings]"
-msgstr ""
+msgstr "[GENERAL_CHILD_NAME:пташеня альбатроса:пташенята альбатросів]"
 
 msgctxt "CREATURE:BIRD_ALBATROSS"
 msgid "[PREFSTRING:large wings]"
-msgstr ""
+msgstr "[PREFSTRING:великі крила]"
 
 msgctxt "CREATURE:BIRD_ALBATROSS"
 msgid "[ATTACK_VERB:bite:bites]"
@@ -7778,40 +7821,45 @@ msgstr "[TLCM_NOUN:очі:PLURAL]"
 
 msgctxt "CREATURE:ALBATROSS_MAN"
 msgid "[CASTE_NAME:albatross man:albatross men:albatross man]"
-msgstr ""
+msgstr "[CASTE_NAME:альбатрос-людина:альбатроси-люди:альбатрос-людина]"
 
 msgctxt "CREATURE:ALBATROSS_MAN"
 msgid "[CASTE_NAME:albatross woman:albatross women:albatross woman]"
-msgstr ""
+msgstr "[CASTE_NAME:альбатрос-людина:альбатроси-люди:альбатрос-людина]"
 
 msgctxt "CREATURE:ALBATROSS_MAN"
 msgid "[NAME:albatross man:albatross men:albatross man]"
-msgstr ""
+msgstr "[NAME:альбатрос-людина:альбатроси-люди:альбатрос-людина]"
 
 msgctxt "CREATURE:ALBATROSS_MAN"
 msgid "[DESCRIPTION:A person with the head and wings of an albatross.]"
-msgstr ""
+msgstr "[DESCRIPTION:Людина з головою та крилами альбатроса.]"
 
 msgctxt "CREATURE:GIANT_ALBATROSS"
 msgid "[NAME:giant albatross:giant albatrosses:giant albatross]"
 msgstr ""
+"[NAME:велетенський альбатрос:велетенські альбатроси:велетенський альбатрос]"
 
 msgctxt "CREATURE:GIANT_ALBATROSS"
 msgid "[CASTE_NAME:giant albatross:giant albatrosses:giant albatross]"
 msgstr ""
+"[CASTE_NAME:велетенський альбатрос:велетенські альбатроси:велетенський "
+"альбатрос]"
 
 msgctxt "CREATURE:GIANT_ALBATROSS"
 msgid ""
 "[GENERAL_CHILD_NAME:giant albatross hatchling:giant albatross hatchlings]"
 msgstr ""
+"[GENERAL_CHILD_NAME:пташеня велетенського альбатроса:пташенята велетенських "
+"альбатросів]"
 
 msgctxt "CREATURE:GIANT_ALBATROSS"
 msgid "[DESCRIPTION:A huge monster in the shape of an albatross.]"
-msgstr ""
+msgstr "[DESCRIPTION:Величезне чудовисько у формі альбатроса.]"
 
 msgctxt "CREATURE:GIANT_ALBATROSS"
 msgid "[PREFSTRING:large wings]"
-msgstr ""
+msgstr "[PREFSTRING:великі крила]"
 
 msgctxt "CREATURE:BIRD_OWL_GREAT_HORNED"
 msgid ""
@@ -7838,7 +7886,7 @@ msgstr ""
 
 msgctxt "CREATURE:BIRD_OWL_GREAT_HORNED"
 msgid "[PREFSTRING:piercing yellow eyes]"
-msgstr ""
+msgstr "[PREFSTRING:пронизливі жовті очі]"
 
 msgctxt "CREATURE:BIRD_OWL_GREAT_HORNED"
 msgid "[PREFSTRING:ear tufts]"
@@ -7850,7 +7898,7 @@ msgstr "[ATTACK_VERB:кусаєте:кусає]"
 
 msgctxt "CREATURE:BIRD_OWL_GREAT_HORNED"
 msgid "[ATTACK_VERB:snatch at:snatches at]"
-msgstr ""
+msgstr "[ATTACK_VERB:хапає:хапають]"
 
 msgctxt "CREATURE:BIRD_OWL_GREAT_HORNED"
 msgid "[TLCM_NOUN:feathers:PLURAL]"
@@ -7921,7 +7969,7 @@ msgstr "[DESCRIPTION:Величезне чудовисько у формі ве�
 
 msgctxt "CREATURE:GIANT_GREAT_HORNED_OWL"
 msgid "[PREFSTRING:piercing yellow eyes]"
-msgstr ""
+msgstr "[PREFSTRING:пронизливі жовті очі]"
 
 msgctxt "CREATURE:GIANT_GREAT_HORNED_OWL"
 msgid "[PREFSTRING:ear tufts]"
@@ -7929,7 +7977,7 @@ msgstr "[PREFSTRING:пучки на вухах]"
 
 msgctxt "CREATURE:BIRD_EAGLE"
 msgid "[DESCRIPTION:A small bird of prey.]"
-msgstr ""
+msgstr "[DESCRIPTION:Невеликий хижий птах.]"
 
 msgctxt "CREATURE:BIRD_EAGLE"
 msgid "[NAME:eagle:eagles:eagle]"
@@ -7941,7 +7989,7 @@ msgstr "[CASTE_NAME:орел:орли:орла]"
 
 msgctxt "CREATURE:BIRD_EAGLE"
 msgid "[GENERAL_CHILD_NAME:eaglet:eaglets]"
-msgstr ""
+msgstr "[GENERAL_CHILD_NAME:орля:орлята]"
 
 msgctxt "CREATURE:BIRD_EAGLE"
 msgid "[PREFSTRING:high soaring]"
@@ -7953,7 +8001,7 @@ msgstr "[ATTACK_VERB:кусаєте:кусає]"
 
 msgctxt "CREATURE:BIRD_EAGLE"
 msgid "[ATTACK_VERB:snatch at:snatches at]"
-msgstr ""
+msgstr "[ATTACK_VERB:хапає:хапають]"
 
 msgctxt "CREATURE:BIRD_EAGLE"
 msgid "[TLCM_NOUN:feathers:PLURAL]"
@@ -7969,35 +8017,36 @@ msgstr "[TLCM_NOUN:очі:PLURAL]"
 
 msgctxt "CREATURE:EAGLE_MAN"
 msgid "[CASTE_NAME:eagle man:eagle men:eagle man]"
-msgstr ""
+msgstr "[CASTE_NAME:орел-людина:орли-люди:орел-людина]"
 
 msgctxt "CREATURE:EAGLE_MAN"
 msgid "[CASTE_NAME:eagle woman:eagle women:eagle woman]"
-msgstr ""
+msgstr "[CASTE_NAME:орел-людина:орли-люди:орел-людина]"
 
 msgctxt "CREATURE:EAGLE_MAN"
 msgid "[NAME:eagle man:eagle men:eagle man]"
-msgstr ""
+msgstr "[NAME:орел-людина:орли-люди:орел-людина]"
 
 msgctxt "CREATURE:EAGLE_MAN"
 msgid "[DESCRIPTION:A feathered person with the head and wings of an eagle.]"
-msgstr ""
+msgstr "[DESCRIPTION:Перната істота з головою та крилами орла.]"
 
 msgctxt "CREATURE:GIANT_EAGLE"
 msgid "[NAME:giant eagle:giant eagles:giant eagle]"
-msgstr ""
+msgstr "[NAME:велетенський орел:велетенські орли:велетенський орел]"
 
 msgctxt "CREATURE:GIANT_EAGLE"
 msgid "[CASTE_NAME:giant eagle:giant eagles:giant eagle]"
-msgstr ""
+msgstr "[CASTE_NAME:велетенський орел:велетенські орли:велетенський орел]"
 
 msgctxt "CREATURE:GIANT_EAGLE"
 msgid "[GENERAL_CHILD_NAME:giant eagle chick:giant eagle chicks]"
 msgstr ""
+"[GENERAL_CHILD_NAME:орленя велетенського орла:орленята велетенських орлів]"
 
 msgctxt "CREATURE:GIANT_EAGLE"
 msgid "[DESCRIPTION:A huge monster in the form of an eagle.]"
-msgstr ""
+msgstr "[DESCRIPTION:Величезне чудовисько у формі орла.]"
 
 msgctxt "CREATURE:GIANT_EAGLE"
 msgid "[PREFSTRING:high soaring]"
@@ -8005,7 +8054,7 @@ msgstr "[PREFSTRING:високо ширяє]"
 
 msgctxt "CREATURE:BIRD_HORNBILL"
 msgid "[DESCRIPTION:A tiny bird with a large, brightly-colored bill.]"
-msgstr ""
+msgstr "[DESCRIPTION:Крихітний птах із великим яскраво забарвленим дзьобом.]"
 
 msgctxt "CREATURE:BIRD_HORNBILL"
 msgid "[NAME:hornbill:hornbills:hornbill]"
@@ -8021,7 +8070,7 @@ msgstr "[GENERAL_CHILD_NAME:пташеня калао:пташенята кал�
 
 msgctxt "CREATURE:BIRD_HORNBILL"
 msgid "[PREFSTRING:great bills]"
-msgstr ""
+msgstr "[PREFSTRING:величезні дзьоби]"
 
 msgctxt "CREATURE:BIRD_HORNBILL"
 msgid "[ATTACK_VERB:bite:bites]"
@@ -8029,7 +8078,7 @@ msgstr "[ATTACK_VERB:кусаєте:кусає]"
 
 msgctxt "CREATURE:BIRD_HORNBILL"
 msgid "[ATTACK_VERB:snatch at:snatches at]"
-msgstr ""
+msgstr "[ATTACK_VERB:хапає:хапають]"
 
 msgctxt "CREATURE:BIRD_HORNBILL"
 msgid "[TLCM_NOUN:feathers:PLURAL]"
@@ -8057,7 +8106,7 @@ msgstr "[NAME:людина-калао:люди-калао:людини-кала�
 
 msgctxt "CREATURE:HORNBILL_MAN"
 msgid "[DESCRIPTION:A feathered person with a brightly-colored bill.]"
-msgstr ""
+msgstr "[DESCRIPTION:Перната істота з яскраво забарвленим дзьобом.]"
 
 msgctxt "CREATURE:GIANT_HORNBILL"
 msgid "[NAME:giant hornbill:giant hornbills:giant hornbill]"
@@ -8077,7 +8126,7 @@ msgstr "[DESCRIPTION:Величезне чудовисько у формі ка�
 
 msgctxt "CREATURE:GIANT_HORNBILL"
 msgid "[PREFSTRING:great bills]"
-msgstr ""
+msgstr "[PREFSTRING:величезні дзьоби]"
 
 msgctxt "CREATURE:BIRD_LOVEBIRD_MASKED"
 msgid ""
@@ -8089,20 +8138,23 @@ msgstr ""
 
 msgctxt "CREATURE:BIRD_LOVEBIRD_MASKED"
 msgid "[NAME:masked lovebird:masked lovebirds:masked lovebird]"
-msgstr ""
+msgstr "[NAME:масковий нерозлучник:маскові нерозлучники:масковий нерозлучник]"
 
 msgctxt "CREATURE:BIRD_LOVEBIRD_MASKED"
 msgid "[CASTE_NAME:masked lovebird:masked lovebirds:masked lovebird]"
 msgstr ""
+"[CASTE_NAME:масковий нерозлучник:маскові нерозлучники:масковий нерозлучник]"
 
 msgctxt "CREATURE:BIRD_LOVEBIRD_MASKED"
 msgid ""
 "[GENERAL_CHILD_NAME:masked lovebird hatchling:masked lovebird hatchlings]"
 msgstr ""
+"[GENERAL_CHILD_NAME:пташеня маскового нерозлучника:пташенята маскових "
+"нерозлучників]"
 
 msgctxt "CREATURE:BIRD_LOVEBIRD_MASKED"
 msgid "[PREFSTRING:loving nature]"
-msgstr ""
+msgstr "[PREFSTRING:любляча натура]"
 
 msgctxt "CREATURE:BIRD_LOVEBIRD_MASKED"
 msgid "[ATTACK_VERB:bite:bites]"
@@ -8110,7 +8162,7 @@ msgstr "[ATTACK_VERB:кусаєте:кусає]"
 
 msgctxt "CREATURE:BIRD_LOVEBIRD_MASKED"
 msgid "[ATTACK_VERB:snatch at:snatches at]"
-msgstr ""
+msgstr "[ATTACK_VERB:хапає:хапають]"
 
 msgctxt "CREATURE:BIRD_LOVEBIRD_MASKED"
 msgid "[TLCM_NOUN:feathers:PLURAL]"
@@ -8128,27 +8180,36 @@ msgctxt "CREATURE:MASKED_LOVEBIRD_MAN"
 msgid ""
 "[CASTE_NAME:masked lovebird man:masked lovebird men:masked lovebird man]"
 msgstr ""
+"[CASTE_NAME:масковий нерозлучник-людина:маскові нерозлучники-люди:масковий "
+"нерозлучник-людина]"
 
 msgctxt "CREATURE:MASKED_LOVEBIRD_MAN"
 msgid ""
 "[CASTE_NAME:masked lovebird woman:masked lovebird women:masked lovebird "
 "woman]"
 msgstr ""
+"[CASTE_NAME:масковий нерозлучник-людина:маскові нерозлучники-люди:масковий "
+"нерозлучник-людина]"
 
 msgctxt "CREATURE:MASKED_LOVEBIRD_MAN"
 msgid "[NAME:masked lovebird man:masked lovebird men:masked lovebird man]"
 msgstr ""
+"[NAME:масковий нерозлучник-людина:маскові нерозлучники-люди:масковий "
+"нерозлучник-людина]"
 
 msgctxt "CREATURE:MASKED_LOVEBIRD_MAN"
 msgid ""
 "[DESCRIPTION:A colorful person with the head and wings of a masked "
 "lovebird.]"
 msgstr ""
+"[DESCRIPTION:Барвиста істота з головою та крилами маскового нерозлучника.]"
 
 msgctxt "CREATURE:GIANT_MASKED_LOVEBIRD"
 msgid ""
 "[NAME:giant masked lovebird:giant masked lovebirds:giant masked lovebird]"
 msgstr ""
+"[NAME:велетенський масковий нерозлучник:велетенські маскові "
+"нерозлучники:велетенський масковий нерозлучник]"
 
 msgctxt "CREATURE:GIANT_MASKED_LOVEBIRD"
 msgid ""
@@ -8168,11 +8229,11 @@ msgstr ""
 
 msgctxt "CREATURE:GIANT_MASKED_LOVEBIRD"
 msgid "[DESCRIPTION:A huge monster in the form of a masked lovebird.]"
-msgstr ""
+msgstr "[DESCRIPTION:Величезне чудовисько у формі маскового нерозлучника.]"
 
 msgctxt "CREATURE:GIANT_MASKED_LOVEBIRD"
 msgid "[PREFSTRING:loving nature]"
-msgstr ""
+msgstr "[PREFSTRING:любляча натура]"
 
 msgctxt "CREATURE:BIRD_BUSHTIT"
 msgid "[DESCRIPTION:A tiny brown bird found in open woodlands.]"
@@ -8180,15 +8241,15 @@ msgstr "[DESCRIPTION:Крихітний коричневий птах, що ме
 
 msgctxt "CREATURE:BIRD_BUSHTIT"
 msgid "[NAME:bushtit:bushtits:bushtit]"
-msgstr ""
+msgstr "[NAME:куцохвіст:куцохвости:куцохвіст]"
 
 msgctxt "CREATURE:BIRD_BUSHTIT"
 msgid "[CASTE_NAME:bushtit:bushtits:bushtit]"
-msgstr ""
+msgstr "[CASTE_NAME:куцохвіст:куцохвости:куцохвіст]"
 
 msgctxt "CREATURE:BIRD_BUSHTIT"
 msgid "[GENERAL_CHILD_NAME:bushtit hatchling:bushtit hatchlings]"
-msgstr ""
+msgstr "[GENERAL_CHILD_NAME:пташеня куцохвоста:пташенята куцохвостів]"
 
 msgctxt "CREATURE:BIRD_BUSHTIT"
 msgid "[PREFSTRING:small size]"
@@ -8196,7 +8257,7 @@ msgstr "[PREFSTRING:малий розмір]"
 
 msgctxt "CREATURE:BIRD_BUSHTIT"
 msgid "[PREFSTRING:twittering groups]"
-msgstr ""
+msgstr "[PREFSTRING:щебетливими зграйками]"
 
 msgctxt "CREATURE:BIRD_BUSHTIT"
 msgid "[ATTACK_VERB:bite:bites]"
@@ -8204,7 +8265,7 @@ msgstr "[ATTACK_VERB:кусаєте:кусає]"
 
 msgctxt "CREATURE:BIRD_BUSHTIT"
 msgid "[ATTACK_VERB:snatch at:snatches at]"
-msgstr ""
+msgstr "[ATTACK_VERB:хапає:хапають]"
 
 msgctxt "CREATURE:BIRD_BUSHTIT"
 msgid "[TLCM_NOUN:feathers:PLURAL]"
@@ -8220,35 +8281,40 @@ msgstr "[TLCM_NOUN:очі:PLURAL]"
 
 msgctxt "CREATURE:BUSHTIT_MAN"
 msgid "[CASTE_NAME:bushtit man:bushtit men:bushtit man]"
-msgstr ""
+msgstr "[CASTE_NAME:куцохвіст-людина:куцохвости-люди:куцохвіст-людина]"
 
 msgctxt "CREATURE:BUSHTIT_MAN"
 msgid "[CASTE_NAME:bushtit woman:bushtit women:bushtit woman]"
-msgstr ""
+msgstr "[CASTE_NAME:куцохвіст-людина:куцохвости-люди:куцохвіст-людина]"
 
 msgctxt "CREATURE:BUSHTIT_MAN"
 msgid "[NAME:bushtit man:bushtit men:bushtit man]"
-msgstr ""
+msgstr "[NAME:куцохвіст-людина:куцохвости-люди:куцохвіст-людина]"
 
 msgctxt "CREATURE:BUSHTIT_MAN"
 msgid "[DESCRIPTION:A person with the head and wings of a bushtit.]"
-msgstr ""
+msgstr "[DESCRIPTION:Людина з головою та крилами куцохвоста.]"
 
 msgctxt "CREATURE:GIANT_BUSHTIT"
 msgid "[NAME:giant bushtit:giant bushtits:giant bushtit]"
 msgstr ""
+"[NAME:велетенський куцохвіст:велетенські куцохвости:велетенський куцохвіст]"
 
 msgctxt "CREATURE:GIANT_BUSHTIT"
 msgid "[CASTE_NAME:giant bushtit:giant bushtits:giant bushtit]"
 msgstr ""
+"[CASTE_NAME:велетенський куцохвіст:велетенські куцохвости:велетенський "
+"куцохвіст]"
 
 msgctxt "CREATURE:GIANT_BUSHTIT"
 msgid "[GENERAL_CHILD_NAME:giant bushtit hatchling:giant bushtit hatchlings]"
 msgstr ""
+"[GENERAL_CHILD_NAME:пташеня велетенського куцохвоста:пташенята велетенських "
+"куцохвостів]"
 
 msgctxt "CREATURE:GIANT_BUSHTIT"
 msgid "[DESCRIPTION:A huge monster in the form of a bushtit.]"
-msgstr ""
+msgstr "[DESCRIPTION:Величезне чудовисько у формі куцохвоста.]"
 
 msgctxt "CREATURE:GIANT_BUSHTIT"
 msgid "[PREFSTRING:somewhat great size]"
@@ -8256,7 +8322,7 @@ msgstr "[PREFSTRING:дещо великого розміру]"
 
 msgctxt "CREATURE:GIANT_BUSHTIT"
 msgid "[PREFSTRING:twittering groups]"
-msgstr ""
+msgstr "[PREFSTRING:щебетливими зграйками]"
 
 msgctxt "CREATURE:DAMSELFLY"
 msgid "[DESCRIPTION:A tiny, colorful, long-bodied insect.]"
@@ -8264,11 +8330,11 @@ msgstr "[DESCRIPTION:Крихітна, барвиста, довготіла ко
 
 msgctxt "CREATURE:DAMSELFLY"
 msgid "[NAME:damselfly:damselflies:damselfly]"
-msgstr ""
+msgstr "[NAME:рівнокрилка:рівнокрилки:рівнокрилка]"
 
 msgctxt "CREATURE:DAMSELFLY"
 msgid "[CASTE_NAME:damselfly:damselflies:damselfly]"
-msgstr ""
+msgstr "[CASTE_NAME:рівнокрилка:рівнокрилки:рівнокрилка]"
 
 msgctxt "CREATURE:DAMSELFLY"
 msgid "[PREFSTRING:coloration]"
@@ -8284,31 +8350,35 @@ msgstr "[TLCM_NOUN:очі:PLURAL]"
 
 msgctxt "CREATURE:DAMSELFLY_MAN"
 msgid "[CASTE_NAME:damselfly man:damselfly men:damselfly man]"
-msgstr ""
+msgstr "[CASTE_NAME:рівнокрилка-людина:рівнокрилки-люди:рівнокрилка-людина]"
 
 msgctxt "CREATURE:DAMSELFLY_MAN"
 msgid "[CASTE_NAME:damselfly woman:damselfly women:damselfly woman]"
-msgstr ""
+msgstr "[CASTE_NAME:рівнокрилка-людина:рівнокрилки-люди:рівнокрилка-людина]"
 
 msgctxt "CREATURE:DAMSELFLY_MAN"
 msgid "[NAME:damselfly man:damselfly men:damselfly man]"
-msgstr ""
+msgstr "[NAME:рівнокрилка-людина:рівнокрилки-люди:рівнокрилка-людина]"
 
 msgctxt "CREATURE:DAMSELFLY_MAN"
 msgid "[DESCRIPTION:A person with the wings and head of a damselfly.]"
-msgstr ""
+msgstr "[DESCRIPTION:Людина з крилами та головою рівнокрилки.]"
 
 msgctxt "CREATURE:GIANT_DAMSELFLY"
 msgid "[NAME:giant damselfly:giant damselflies:giant damselfly]"
 msgstr ""
+"[NAME:велетенська рівнокрилка:велетенські рівнокрилки:велетенська "
+"рівнокрилка]"
 
 msgctxt "CREATURE:GIANT_DAMSELFLY"
 msgid "[CASTE_NAME:giant damselfly:giant damselflies:giant damselfly]"
 msgstr ""
+"[CASTE_NAME:велетенська рівнокрилка:велетенські рівнокрилки:велетенська "
+"рівнокрилка]"
 
 msgctxt "CREATURE:GIANT_DAMSELFLY"
 msgid "[DESCRIPTION:A large monster in the shape of a damselfly.]"
-msgstr ""
+msgstr "[DESCRIPTION:Велике чудовисько у формі рівнокрилки.]"
 
 msgctxt "CREATURE:GIANT_DAMSELFLY"
 msgid "[PREFSTRING:coloration]"
@@ -8317,15 +8387,15 @@ msgstr "[PREFSTRING:забарвлення]"
 msgctxt "CREATURE:MOTH"
 msgid ""
 "[DESCRIPTION:A tiny nocturnal insect.  It flies toward flames in the night.]"
-msgstr ""
+msgstr "[DESCRIPTION:Крихітна нічна комаха. Вона летить на вогонь уночі.]"
 
 msgctxt "CREATURE:MOTH"
 msgid "[NAME:moth:moths:moth]"
-msgstr ""
+msgstr "[NAME:міль:метелики молі:міль]"
 
 msgctxt "CREATURE:MOTH"
 msgid "[CASTE_NAME:moth:moths:moth]"
-msgstr ""
+msgstr "[CASTE_NAME:міль:метелики молі:міль]"
 
 msgctxt "CREATURE:MOTH"
 msgid "[PREFSTRING:coloration]"
@@ -8341,31 +8411,31 @@ msgstr "[TLCM_NOUN:очі:PLURAL]"
 
 msgctxt "CREATURE:MOTH_MAN"
 msgid "[CASTE_NAME:moth man:moth men:moth man]"
-msgstr ""
+msgstr "[CASTE_NAME:міль-людина:молі-люди:міль-людина]"
 
 msgctxt "CREATURE:MOTH_MAN"
 msgid "[CASTE_NAME:moth woman:moth women:moth woman]"
-msgstr ""
+msgstr "[CASTE_NAME:міль-людина:молі-люди:міль-людина]"
 
 msgctxt "CREATURE:MOTH_MAN"
 msgid "[NAME:moth man:moth men:moth man]"
-msgstr ""
+msgstr "[NAME:міль-людина:молі-люди:міль-людина]"
 
 msgctxt "CREATURE:MOTH_MAN"
 msgid "[DESCRIPTION:A person with the head and wings of a moth.]"
-msgstr ""
+msgstr "[DESCRIPTION:Людина з головою та крилами молі.]"
 
 msgctxt "CREATURE:GIANT_MOTH"
 msgid "[NAME:giant moth:giant moths:giant moth]"
-msgstr ""
+msgstr "[NAME:велетенська міль:велетенські молі:велетенська міль]"
 
 msgctxt "CREATURE:GIANT_MOTH"
 msgid "[CASTE_NAME:giant moth:giant moths:giant moth]"
-msgstr ""
+msgstr "[CASTE_NAME:велетенська міль:велетенські молі:велетенська міль]"
 
 msgctxt "CREATURE:GIANT_MOTH"
 msgid "[DESCRIPTION:A large monster in the form of a moth.]"
-msgstr ""
+msgstr "[DESCRIPTION:Велике чудовисько у формі молі.]"
 
 msgctxt "CREATURE:GIANT_MOTH"
 msgid "[PREFSTRING:coloration]"
@@ -8405,31 +8475,31 @@ msgstr "[TLCM_NOUN:очі:PLURAL]"
 
 msgctxt "CREATURE:GRASSHOPPER_MAN"
 msgid "[CASTE_NAME:grasshopper man:grasshopper men:grasshopper man]"
-msgstr ""
+msgstr "[CASTE_NAME:коник-людина:коники-люди:коник-людина]"
 
 msgctxt "CREATURE:GRASSHOPPER_MAN"
 msgid "[CASTE_NAME:grasshopper woman:grasshopper women:grasshopper woman]"
-msgstr ""
+msgstr "[CASTE_NAME:коник-людина:коники-люди:коник-людина]"
 
 msgctxt "CREATURE:GRASSHOPPER_MAN"
 msgid "[NAME:grasshopper man:grasshopper men:grasshopper man]"
-msgstr ""
+msgstr "[NAME:коник-людина:коники-люди:коник-людина]"
 
 msgctxt "CREATURE:GRASSHOPPER_MAN"
 msgid "[DESCRIPTION:A person with the head and legs of a grasshopper.]"
-msgstr ""
+msgstr "[DESCRIPTION:Людина з головою та ногами коника.]"
 
 msgctxt "CREATURE:GIANT_GRASSHOPPER"
 msgid "[NAME:giant grasshopper:giant grasshoppers:giant grasshopper]"
-msgstr ""
+msgstr "[NAME:велетенський коник:велетенські коники:велетенський коник]"
 
 msgctxt "CREATURE:GIANT_GRASSHOPPER"
 msgid "[CASTE_NAME:giant grasshopper:giant grasshoppers:giant grasshopper]"
-msgstr ""
+msgstr "[CASTE_NAME:велетенський коник:велетенські коники:велетенський коник]"
 
 msgctxt "CREATURE:GIANT_GRASSHOPPER"
 msgid "[DESCRIPTION:A huge creature in the shape of a grasshopper.]"
-msgstr ""
+msgstr "[DESCRIPTION:Величезна істота у формі коника.]"
 
 msgctxt "CREATURE:GIANT_GRASSHOPPER"
 msgid "[PREFSTRING:chirping]"
@@ -8449,47 +8519,47 @@ msgstr ""
 
 msgctxt "CREATURE:BARK_SCORPION"
 msgid "[NAME:bark scorpion:bark scorpions:bark scorpion]"
-msgstr ""
+msgstr "[NAME:деревний скорпіон:деревні скорпіони:деревний скорпіон]"
 
 msgctxt "CREATURE:BARK_SCORPION"
 msgid "[CASTE_NAME:bark scorpion:bark scorpions:bark scorpion]"
-msgstr ""
+msgstr "[CASTE_NAME:деревний скорпіон:деревні скорпіони:деревний скорпіон]"
 
 msgctxt "CREATURE:BARK_SCORPION"
 msgid "[PREFSTRING:pincers]"
-msgstr ""
+msgstr "[PREFSTRING:клешні]"
 
 msgctxt "CREATURE:BARK_SCORPION"
 msgid "[PREFSTRING:stinging tail]"
-msgstr ""
+msgstr "[PREFSTRING:жалкий хвіст]"
 
 msgctxt "CREATURE:BARK_SCORPION"
 msgid "[STATE_NAME:ALL_SOLID:frozen bark scorpion venom]"
-msgstr ""
+msgstr "[STATE_NAME:ALL_SOLID:заморожена отрута деревного скорпіона]"
 
 msgctxt "CREATURE:BARK_SCORPION"
 msgid "[STATE_ADJ:ALL_SOLID:frozen bark scorpion venom]"
-msgstr ""
+msgstr "[STATE_ADJ:ALL_SOLID:заморожена отрута деревного скорпіона]"
 
 msgctxt "CREATURE:BARK_SCORPION"
 msgid "[STATE_NAME:LIQUID:bark scorpion venom]"
-msgstr ""
+msgstr "[STATE_NAME:LIQUID:отрута деревного скорпіона]"
 
 msgctxt "CREATURE:BARK_SCORPION"
 msgid "[STATE_ADJ:LIQUID:bark scorpion venom]"
-msgstr ""
+msgstr "[STATE_ADJ:LIQUID:отрута деревного скорпіона]"
 
 msgctxt "CREATURE:BARK_SCORPION"
 msgid "[STATE_NAME:GAS:boiling bark scorpion venom]"
-msgstr ""
+msgstr "[STATE_NAME:GAS:кипляча отрута деревного скорпіона]"
 
 msgctxt "CREATURE:BARK_SCORPION"
 msgid "[STATE_ADJ:GAS:boiling bark scorpion venom]"
-msgstr ""
+msgstr "[STATE_ADJ:GAS:кипляча отрута деревного скорпіона]"
 
 msgctxt "CREATURE:BARK_SCORPION"
 msgid "[SYN_NAME:bark scorpion sting]"
-msgstr ""
+msgstr "[SYN_NAME:жалення деревного скорпіона]"
 
 msgctxt "CREATURE:BARK_SCORPION"
 msgid "[VERMIN_BITE:10:stung:]"
@@ -8505,7 +8575,7 @@ msgstr "[TLCM_NOUN:очі:PLURAL]"
 
 msgctxt "CREATURE:BARK_SCORPION_MAN"
 msgid "[CVCT_TARGET:bark scorpion]"
-msgstr ""
+msgstr "[CVCT_TARGET:деревний скорпіон]"
 
 msgctxt "CREATURE:BARK_SCORPION_MAN"
 msgid "[CVCT_REPLACEMENT:bark scorpion man]"
@@ -8514,24 +8584,31 @@ msgstr "[CVCT_REPLACEMENT:людина-короїдний скорпіон]"
 msgctxt "CREATURE:BARK_SCORPION_MAN"
 msgid "[CASTE_NAME:bark scorpion man:bark scorpion men:bark scorpion man]"
 msgstr ""
+"[CASTE_NAME:деревний скорпіон-людина:деревні скорпіони-люди:деревний "
+"скорпіон-людина]"
 
 msgctxt "CREATURE:BARK_SCORPION_MAN"
 msgid ""
 "[CASTE_NAME:bark scorpion woman:bark scorpion women:bark scorpion woman]"
 msgstr ""
+"[CASTE_NAME:деревний скорпіон-людина:деревні скорпіони-люди:деревний "
+"скорпіон-людина]"
 
 msgctxt "CREATURE:BARK_SCORPION_MAN"
 msgid "[NAME:bark scorpion man:bark scorpion men:bark scorpion man]"
 msgstr ""
+"[NAME:деревний скорпіон-людина:деревні скорпіони-люди:деревний скорпіон-"
+"людина]"
 
 msgctxt "CREATURE:BARK_SCORPION_MAN"
 msgid ""
 "[DESCRIPTION:A person with the head, pincers and tail of a bark scorpion.]"
 msgstr ""
+"[DESCRIPTION:Людина з головою, клешнями та хвостом деревного скорпіона.]"
 
 msgctxt "CREATURE:GIANT_BARK_SCORPION"
 msgid "[CVCT_TARGET:bark scorpion]"
-msgstr ""
+msgstr "[CVCT_TARGET:деревний скорпіон]"
 
 msgctxt "CREATURE:GIANT_BARK_SCORPION"
 msgid "[CVCT_REPLACEMENT:giant bark scorpion]"
@@ -8540,23 +8617,27 @@ msgstr "[CVCT_REPLACEMENT:велетенський коровий скорпіо
 msgctxt "CREATURE:GIANT_BARK_SCORPION"
 msgid "[NAME:giant bark scorpion:giant bark scorpions:giant bark scorpion]"
 msgstr ""
+"[NAME:велетенський деревний скорпіон:велетенські деревні "
+"скорпіони:велетенський деревний скорпіон]"
 
 msgctxt "CREATURE:GIANT_BARK_SCORPION"
 msgid ""
 "[CASTE_NAME:giant bark scorpion:giant bark scorpions:giant bark scorpion]"
 msgstr ""
+"[CASTE_NAME:велетенський деревний скорпіон:велетенські деревні "
+"скорпіони:велетенський деревний скорпіон]"
 
 msgctxt "CREATURE:GIANT_BARK_SCORPION"
 msgid "[DESCRIPTION:A huge monster in the form of a bark scorpion.]"
-msgstr ""
+msgstr "[DESCRIPTION:Величезне чудовисько у формі деревного скорпіона.]"
 
 msgctxt "CREATURE:GIANT_BARK_SCORPION"
 msgid "[PREFSTRING:pincers]"
-msgstr ""
+msgstr "[PREFSTRING:клешні]"
 
 msgctxt "CREATURE:GIANT_BARK_SCORPION"
 msgid "[PREFSTRING:stinging tail]"
-msgstr ""
+msgstr "[PREFSTRING:жалкий хвіст]"
 
 msgctxt "CREATURE:MANTIS"
 msgid ""
@@ -8576,11 +8657,11 @@ msgstr "[CASTE_NAME:богомол:богомоли:богомола]"
 
 msgctxt "CREATURE:MANTIS"
 msgid "[PREFSTRING:predatory nature]"
-msgstr ""
+msgstr "[PREFSTRING:хижий характер]"
 
 msgctxt "CREATURE:MANTIS"
 msgid "[PREFSTRING:grasping legs]"
-msgstr ""
+msgstr "[PREFSTRING:хапальні ноги]"
 
 msgctxt "CREATURE:MANTIS"
 msgid "[TLCM_NOUN:chitin:SINGULAR]"
