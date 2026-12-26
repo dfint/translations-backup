@@ -23,7 +23,7 @@ Kortfattade instruktioner för hur du installerar översättningen:
 
 Om du får problem med installationsprogrammet, till exempel om du använder Windows 7 eller 8, kan du använda [package-builder](https://dfint-package-build.streamlit.app){:target="_blank"} i stället.
 
-![screenshot](screenshot.png){:.centered}
+![skärmbild](screenshot.png){:.centered}
 
 ### Länkar
 
