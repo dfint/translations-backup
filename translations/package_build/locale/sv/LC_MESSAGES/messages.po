@@ -36,13 +36,15 @@ msgid ""
 "Use the package builder only if the installer doesn't work for you or you "
 "have some other issues with it."
 msgstr ""
+"Skapa eller hämta ett paket och packa upp det i spelets katalog så att "
+"befintliga filer ersätts."
+
+msgid "DF version"
+msgstr ""
 "Vi rekommenderar att du använder [dfint-"
 "installer](https://github.com/dfint/installer) i stället för den här appen. "
 "Använd paketbyggaren bara om installationsprogrammet inte fungerar eller om "
 "du har andra problem med det."
-
-msgid "DF version"
-msgstr "DF-version"
 
 msgid "Operating system/platform"
 msgstr "Operativsystem/plattform"
@@ -94,13 +96,13 @@ msgid "Downloading offsets..."
 msgstr "Hämtar offsetvärden…"
 
 msgid "Downloading csv dictionary..."
-msgstr "Hämtar CSV-ordlista…"
+msgstr "Hämtar offsetvärden…"
 
 msgid "Downloading font file..."
 msgstr "Hämtar typsnittsfil…"
 
 msgid "Downloading encoding config..."
-msgstr "Hämtar teckenkodningskonfiguration…"
+msgstr "Hämtar inställningar för teckenkodning…"
 
 msgid "Package files available to download"
 msgstr "Paketfiler som kan hämtas"
@@ -127,7 +129,7 @@ msgid "Download"
 msgstr "Hämta"
 
 msgid "Getting hook metadata..."
-msgstr "Hämtar metadata för insticksmodulen…"
+msgstr "Hämtar insticksmetadata…"
 
 msgid "Getting dictionary metadata..."
 msgstr "Hämtar metadata för ordlistan…"

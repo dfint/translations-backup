@@ -11,7 +11,7 @@ downloads:
 
 Installationsprogrammet installerar och uppdaterar översättningar för Dwarf Fortress. Det hämtar filerna för det valda språket och lägger till eller ersätter de filer som behövs i spelmappen.
 
-Installationsprogrammet stöder Dwarf Fortress från version 50.10, inklusive versionerna 51, 52 och 53. Utgåvorna Steam, itch.io och Classic stöds för Windows och Linux.
+Installationsprogrammet stöder Dwarf Fortress från version 50.10, inklusive versionerna 51, 52 och 53. Utgåvorna Steam, itch.io och Classic stöds för både Windows och Linux.
 
 Kortfattade instruktioner för hur du installerar översättningen:
 
