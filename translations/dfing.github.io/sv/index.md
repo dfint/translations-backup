@@ -1,6 +1,6 @@
 ---
-title: "Översättning av Dwarf Fortress till svenska"
-description: "Lokalisering för Dwarf Fortress 50.* och senare versioner"
+title: "Översättning av Dwarf Fortress till ”ditt språk”"
+description: "Lokalisering för Dwarf Fortress 50.* och senare"
 lang: "sv" # replace it with your language code
 permalink: /sv/
 layout: download_page
@@ -11,7 +11,8 @@ downloads:
 
 Installationsprogrammet installerar och uppdaterar översättningar för Dwarf Fortress. Det hämtar filerna för det valda språket och lägger till eller ersätter de filer som behövs i spelmappen.
 
-Installationsprogrammet stöder Dwarf Fortress från version 50.10, inklusive versionerna 51, 52 och 53. Utgåvorna Steam, itch.io och Classic stöds för både Windows och Linux.
+Installationsprogrammet stöder Dwarf Fortress 50.10 och senare, inklusive versionerna 51, 52 och 53.
+Steam-, itch.io- och Classic-utgåvorna stöds för både Windows och Linux.
 
 Kortfattade instruktioner för hur du installerar översättningen:
 
