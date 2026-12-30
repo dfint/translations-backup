@@ -1,5 +1,5 @@
 ---
-title: "Översättning av Dwarf Fortress till ”ditt språk”"
+title: "Översättning av Dwarf Fortress till svenska"
 description: "Lokalisering för Dwarf Fortress 50.* och senare"
 lang: "sv" # replace it with your language code
 permalink: /sv/
